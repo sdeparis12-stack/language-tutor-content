@@ -7,6 +7,15 @@ The app retrieves `lesson_manifest.json` over ordinary HTTPS. Lesson paths and
 `directoryFile` are relative to that manifest. Navigation comes from the authored
 directory, not physical folders.
 
+## Flashcard content draft
+
+[Everyday Spanish — Starter](Drafts/Flashcards/everyday-spanish-starter.md) is the
+initial 60-card set: practical short expressions, clear English cues, one Spanish
+answer per card, and provisional Foundation/Everyday labels. It includes a
+suggested ten-card first tryout. The Markdown is editable content for the planned
+flashcard feature, not an executable lesson pack. Flashcard mode still needs
+implementation; this draft is not listed in the active app catalog.
+
 ## Current organization — catalog 24, November 24, 2026
 
 Use **Refresh Lessons** in the app. Verb Practice now contains:
