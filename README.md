@@ -558,3 +558,18 @@ forms, masks, metadata, supported vocabulary, pause/resume, completion, navigati
 and real HTTPS/offline loading are validated using production app components.
 Live speech recognition remains a device-level check. Dynamic retries are not
 included in this content release.
+
+## Words & Expressions starter — December 4, 2026
+
+`Flashcards/everyday-spanish-starter.json` is the version 1 executable deck for the
+new basic flashcard mode: 60 practical phrases, ten random distinct cards per
+session, English cue, tap to reveal Spanish, then speak. The app bundles the same
+JSON for offline use. Open **Words & Expressions → Refresh Cards** to check for
+newer deck versions. This feed is separate from the Drill/Scenario manifest.
+
+The editable source is `Drafts/Flashcards/everyday-spanish-starter.md`. Each JSON
+card has a stable ID, English cue, Spanish answer, editorial level and optional
+English context note. Update the JSON and increment its integer `version` when
+publishing changes. Preserve IDs for typo corrections; use a new ID for a
+materially different expression. Both starter levels are mixed; adaptive
+reinforcement and difficulty selection are future app features.

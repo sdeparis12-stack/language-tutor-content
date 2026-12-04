@@ -2,10 +2,11 @@
 
 Content draft 1 · December 3, 2026 · 60 cards
 
-**Status:** authored starter content for the proposed flashcard mode. This is not
-an executable Drill pack and is not in the app's active lesson catalog. Flashcard
-mode still needs implementation. Publishing this file does not make it appear
-through Refresh Lessons.
+**Status (December 4, 2026):** approved authoring source for the basic Words &
+Expressions mode. The executable deck is
+[`../../Flashcards/everyday-spanish-starter.json`](../../Flashcards/everyday-spanish-starter.json).
+It ships with the flashcard app update and refreshes through **Refresh Cards**,
+not the Drill/Scenario lesson catalog or **Refresh Lessons**.
 
 ## Purpose and use
 
@@ -27,8 +28,9 @@ fits the app's Mexican Spanish direction without relying on regional slang.
 
 The stable identifiers are intended to let later progress records follow a card.
 Keep an ID when correcting a typo; assign a new ID if replacing the learning
-item with a materially different expression. Exact storage/versioning behavior
-belongs to the future implementation, not this draft's Markdown syntax.
+item with a materially different expression. The executable JSON uses a stable deck ID and increasing integer version.
+Increment that version when publishing changes; Markdown edits alone do not
+update the app.
 
 ## Provisional difficulty labels
 
@@ -130,7 +132,7 @@ Reveal remains available at either level. This draft has no Stretch cards.
 | everyday-059 | I'm sending you a message. | Le mando un mensaje. | Everyday |
 | everyday-060 | Can you let me know? | ¿Me puede avisar? | Everyday |
 
-## Context notes for future presentation
+## Context notes
 
 These short notes disambiguate the English cue where useful. They are not part of
 the Spanish answer and should not be required in the spoken response.
@@ -152,8 +154,8 @@ the Spanish answer and should not be required in the spoken response.
 
 Use cards **001, 003, 011, 015, 021, 022, 031, 035, 045, 055** in that order for
 an initial content and pacing check. This samples useful expressions across the
-deck without requiring a 60-card run. It is a proposed first session, not a
-published app sequence or an implemented sampling algorithm.
+deck without requiring a 60-card run. It is an optional manual content check. The app draws ten distinct cards
+randomly per session, with no adaptive weighting in this first version.
 
 When trying the content, note which cards feel useful, too obvious, ambiguous,
 or unnecessarily difficult, separately from recognition problems. Revise the
