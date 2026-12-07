@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "id": "spanish-flashcards",
+  "version": 1,
+  "decks": [
+    {
+      "schemaVersion": 1,
+      "id": "everyday-spanish-starter",
+      "version": 1,
+      "title": "Everyday Spanish — Starter",
+      "cards": [
+        {
+          "id": "everyday-001",
+          "english": "I don't understand.",
+          "spanish": "No entiendo.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-002",
+          "english": "Can you repeat that?",
+          "spanish": "¿Puede repetirlo?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-003",
+          "english": "More slowly, please.",
+          "spanish": "Más despacio, por favor.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-004",
+          "english": "What does that mean?",
+          "spanish": "¿Qué significa eso?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-005",
+          "english": "How do you say this in Spanish?",
+          "spanish": "¿Cómo se dice esto en español?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-006",
+          "english": "I don't know how to say it.",
+          "spanish": "No sé cómo decirlo.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-007",
+          "english": "One moment, please.",
+          "spanish": "Un momento, por favor.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-008",
+          "english": "Can you write it down?",
+          "spanish": "¿Puede escribirlo?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-009",
+          "english": "Is it okay like this?",
+          "spanish": "¿Así está bien?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-010",
+          "english": "Now I understand.",
+          "spanish": "Ya entiendo.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-011",
+          "english": "I need help.",
+          "spanish": "Necesito ayuda.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-012",
+          "english": "I'm looking for the bathroom.",
+          "spanish": "Estoy buscando el baño.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-013",
+          "english": "Can you help me?",
+          "spanish": "¿Me puede ayudar?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-014",
+          "english": "I need a little more time.",
+          "spanish": "Necesito un poco más de tiempo.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-015",
+          "english": "I can't find my keys.",
+          "spanish": "No encuentro mis llaves.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-016",
+          "english": "My phone isn't working.",
+          "spanish": "Mi teléfono no funciona.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-017",
+          "english": "My battery is dead.",
+          "spanish": "No tengo batería.",
+          "level": "foundation",
+          "context": "Phone battery"
+        },
+        {
+          "id": "everyday-018",
+          "english": "Can I use your phone?",
+          "spanish": "¿Puedo usar su teléfono?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-019",
+          "english": "Is there water to drink?",
+          "spanish": "¿Hay agua para beber?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-020",
+          "english": "I have everything now.",
+          "spanish": "Ya tengo todo.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-021",
+          "english": "How much does it cost?",
+          "spanish": "¿Cuánto cuesta?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-022",
+          "english": "Can I pay by card?",
+          "spanish": "¿Puedo pagar con tarjeta?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-023",
+          "english": "I'm going to pay in cash.",
+          "spanish": "Voy a pagar en efectivo.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-024",
+          "english": "Do you have change?",
+          "spanish": "¿Tiene cambio?",
+          "level": "foundation",
+          "context": "Paying with cash"
+        },
+        {
+          "id": "everyday-025",
+          "english": "I'm just looking.",
+          "spanish": "Solo estoy mirando.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-026",
+          "english": "I'm looking for another size.",
+          "spanish": "Estoy buscando otra talla.",
+          "level": "everyday",
+          "context": "Shopping for clothes"
+        },
+        {
+          "id": "everyday-027",
+          "english": "Is there anything cheaper?",
+          "spanish": "¿Hay algo más barato?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-028",
+          "english": "I don't need a bag.",
+          "spanish": "No necesito bolsa.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-029",
+          "english": "Can I have the receipt, please?",
+          "spanish": "¿Me da el recibo, por favor?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-030",
+          "english": "That's all, thank you.",
+          "spanish": "Eso es todo, gracias.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-031",
+          "english": "Where is the exit?",
+          "spanish": "¿Dónde está la salida?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-032",
+          "english": "Is it far from here?",
+          "spanish": "¿Está lejos de aquí?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-033",
+          "english": "Can I get there on foot?",
+          "spanish": "¿Puedo ir a pie?",
+          "level": "everyday",
+          "context": "Walking to your destination"
+        },
+        {
+          "id": "everyday-034",
+          "english": "To the right.",
+          "spanish": "A la derecha.",
+          "level": "foundation",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-035",
+          "english": "To the left.",
+          "spanish": "A la izquierda.",
+          "level": "foundation",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-036",
+          "english": "Keep going straight.",
+          "spanish": "Siga derecho.",
+          "level": "everyday",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-037",
+          "english": "Where do I get off?",
+          "spanish": "¿Dónde me bajo?",
+          "level": "everyday",
+          "context": "On a bus or train"
+        },
+        {
+          "id": "everyday-038",
+          "english": "Does this bus go downtown?",
+          "spanish": "¿Este autobús va al centro?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-039",
+          "english": "I don't know where I am.",
+          "spanish": "No sé dónde estoy.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-040",
+          "english": "Can you show me on the map?",
+          "spanish": "¿Me puede mostrar en el mapa?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-041",
+          "english": "At what time?",
+          "spanish": "¿A qué hora?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-042",
+          "english": "Does tomorrow work for you?",
+          "spanish": "¿Le parece bien mañana?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-043",
+          "english": "I can't today.",
+          "spanish": "Hoy no puedo.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-044",
+          "english": "Tomorrow would be better.",
+          "spanish": "Mejor mañana.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-045",
+          "english": "I'm on my way.",
+          "spanish": "Estoy en camino.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-046",
+          "english": "I'm going to be late.",
+          "spanish": "Voy a llegar tarde.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-047",
+          "english": "I'll be there in five minutes.",
+          "spanish": "Llego en cinco minutos.",
+          "level": "everyday",
+          "context": "Arriving at your destination"
+        },
+        {
+          "id": "everyday-048",
+          "english": "Can you wait for me here?",
+          "spanish": "¿Me puede esperar aquí?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-049",
+          "english": "I've arrived.",
+          "spanish": "Ya llegué.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-050",
+          "english": "Shall we meet here?",
+          "spanish": "¿Nos vemos aquí?",
+          "level": "everyday",
+          "context": "Suggesting a meeting place"
+        },
+        {
+          "id": "everyday-051",
+          "english": "Can you close the door?",
+          "spanish": "¿Puede cerrar la puerta?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-052",
+          "english": "It's cold in here.",
+          "spanish": "Hace frío aquí.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-053",
+          "english": "I'm hungry.",
+          "spanish": "Tengo hambre.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-054",
+          "english": "Without sugar, please.",
+          "spanish": "Sin azúcar, por favor.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-055",
+          "english": "To go, please.",
+          "spanish": "Para llevar, por favor.",
+          "level": "foundation",
+          "context": "Ordering food or a drink"
+        },
+        {
+          "id": "everyday-056",
+          "english": "Can you bring me some water?",
+          "spanish": "¿Me trae un poco de agua?",
+          "level": "everyday",
+          "context": "Politely asking for water"
+        },
+        {
+          "id": "everyday-057",
+          "english": "I'm waiting for a package.",
+          "spanish": "Estoy esperando un paquete.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-058",
+          "english": "Can you send me the address?",
+          "spanish": "¿Me puede mandar la dirección?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-059",
+          "english": "I'm sending you a message.",
+          "spanish": "Le mando un mensaje.",
+          "level": "everyday",
+          "context": "Speaking politely to the recipient"
+        },
+        {
+          "id": "everyday-060",
+          "english": "Can you let me know?",
+          "spanish": "¿Me puede avisar?",
+          "level": "everyday"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "making-plans",
+      "version": 1,
+      "title": "Making plans",
+      "cards": [
+        {
+          "id": "everyday-043",
+          "english": "I can't today.",
+          "spanish": "Hoy no puedo.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-044",
+          "english": "Tomorrow would be better.",
+          "spanish": "Mejor mañana.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-045",
+          "english": "I'm on my way.",
+          "spanish": "Estoy en camino.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-046",
+          "english": "I'm going to be late.",
+          "spanish": "Voy a llegar tarde.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-048",
+          "english": "Can you wait for me here?",
+          "spanish": "¿Me puede esperar aquí?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-050",
+          "english": "Shall we meet here?",
+          "spanish": "¿Nos vemos aquí?",
+          "level": "everyday",
+          "context": "Suggesting a meeting place"
+        },
+        {
+          "id": "making-plans-001",
+          "english": "What time shall we meet?",
+          "spanish": "¿A qué hora nos vemos?",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-002",
+          "english": "Are you free on Friday?",
+          "spanish": "¿Tienes tiempo el viernes?",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-003",
+          "english": "Would you like to go for a walk?",
+          "spanish": "¿Quieres salir a caminar?",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-004",
+          "english": "Let's go get a coffee.",
+          "spanish": "Vamos a tomar un café.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-005",
+          "english": "Saturday would be better.",
+          "spanish": "Mejor el sábado.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-006",
+          "english": "We can change the time.",
+          "spanish": "Podemos cambiar la hora.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-007",
+          "english": "I prefer to go in the morning.",
+          "spanish": "Prefiero ir por la mañana.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-008",
+          "english": "Shall we meet at your place?",
+          "spanish": "¿Quedamos en tu casa?",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-009",
+          "english": "I'll let you know this afternoon.",
+          "spanish": "Te aviso esta tarde.",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-010",
+          "english": "I have to work tomorrow.",
+          "spanish": "Tengo que trabajar mañana.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-011",
+          "english": "I can't stay long.",
+          "spanish": "No puedo quedarme mucho tiempo.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-012",
+          "english": "I'll confirm tonight.",
+          "spanish": "Te confirmo esta noche.",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-013",
+          "english": "Can we leave a little later?",
+          "spanish": "¿Podemos salir un poco más tarde?",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-014",
+          "english": "Is anyone else coming?",
+          "spanish": "¿Viene alguien más?",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-015",
+          "english": "I'm going to invite a friend.",
+          "spanish": "Voy a invitar a un amigo.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-016",
+          "english": "I'll bring something to eat.",
+          "spanish": "Llevo algo para comer.",
+          "level": "everyday"
+        },
+        {
+          "id": "making-plans-017",
+          "english": "I'll pick you up at six.",
+          "spanish": "Paso por ti a las seis.",
+          "level": "everyday",
+          "context": "With a friend"
+        },
+        {
+          "id": "making-plans-018",
+          "english": "That works perfectly for me.",
+          "spanish": "Me viene perfecto.",
+          "level": "everyday",
+          "context": "Agreeing to a suggested plan"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "at-the-restaurant",
+      "version": 1,
+      "title": "At the restaurant",
+      "cards": [
+        {
+          "id": "everyday-022",
+          "english": "Can I pay by card?",
+          "spanish": "¿Puedo pagar con tarjeta?",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-023",
+          "english": "I'm going to pay in cash.",
+          "spanish": "Voy a pagar en efectivo.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-030",
+          "english": "That's all, thank you.",
+          "spanish": "Eso es todo, gracias.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-054",
+          "english": "Without sugar, please.",
+          "spanish": "Sin azúcar, por favor.",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-055",
+          "english": "To go, please.",
+          "spanish": "Para llevar, por favor.",
+          "level": "foundation",
+          "context": "Ordering food or a drink"
+        },
+        {
+          "id": "everyday-056",
+          "english": "Can you bring me some water?",
+          "spanish": "¿Me trae un poco de agua?",
+          "level": "everyday",
+          "context": "Politely asking for water"
+        },
+        {
+          "id": "at-the-restaurant-001",
+          "english": "A table for two, please.",
+          "spanish": "Una mesa para dos, por favor.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-002",
+          "english": "Can we sit outside?",
+          "spanish": "¿Podemos sentarnos afuera?",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-003",
+          "english": "Can I see the menu?",
+          "spanish": "¿Me da el menú?",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-004",
+          "english": "What do you recommend?",
+          "spanish": "¿Qué me recomienda?",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-005",
+          "english": "I'd like the grilled chicken.",
+          "spanish": "Quisiera el pollo a la plancha.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-006",
+          "english": "Is this very spicy?",
+          "spanish": "¿Esto pica mucho?",
+          "level": "everyday",
+          "context": "Asking about the food"
+        },
+        {
+          "id": "at-the-restaurant-007",
+          "english": "Without onion, please.",
+          "spanish": "Sin cebolla, por favor.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-008",
+          "english": "The sauce on the side, please.",
+          "spanish": "La salsa aparte, por favor.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-009",
+          "english": "What does it come with?",
+          "spanish": "¿Con qué viene?",
+          "level": "everyday",
+          "context": "Asking about the side dishes"
+        },
+        {
+          "id": "at-the-restaurant-010",
+          "english": "Can we order now?",
+          "spanish": "¿Podemos pedir ya?",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-011",
+          "english": "We're still deciding.",
+          "spanish": "Todavía estamos decidiendo.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-012",
+          "english": "A little more bread, please.",
+          "spanish": "Un poco más de pan, por favor.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-013",
+          "english": "I'm missing a fork.",
+          "spanish": "Me falta un tenedor.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-014",
+          "english": "This isn't what I ordered.",
+          "spanish": "Esto no es lo que pedí.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-015",
+          "english": "Could you heat it up?",
+          "spanish": "¿Me lo puede calentar?",
+          "level": "everyday",
+          "context": "The food arrived cold"
+        },
+        {
+          "id": "at-the-restaurant-016",
+          "english": "Everything was delicious.",
+          "spanish": "Todo estuvo muy rico.",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-017",
+          "english": "Can you bring me the bill, please?",
+          "spanish": "¿Me trae la cuenta, por favor?",
+          "level": "everyday"
+        },
+        {
+          "id": "at-the-restaurant-018",
+          "english": "Can we pay separately?",
+          "spanish": "¿Podemos pagar por separado?",
+          "level": "everyday"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "asking-for-directions",
+      "version": 1,
+      "title": "Asking for directions",
+      "cards": [
+        {
+          "id": "everyday-031",
+          "english": "Where is the exit?",
+          "spanish": "¿Dónde está la salida?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-032",
+          "english": "Is it far from here?",
+          "spanish": "¿Está lejos de aquí?",
+          "level": "foundation"
+        },
+        {
+          "id": "everyday-033",
+          "english": "Can I get there on foot?",
+          "spanish": "¿Puedo ir a pie?",
+          "level": "everyday",
+          "context": "Walking to your destination"
+        },
+        {
+          "id": "everyday-034",
+          "english": "To the right.",
+          "spanish": "A la derecha.",
+          "level": "foundation",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-035",
+          "english": "To the left.",
+          "spanish": "A la izquierda.",
+          "level": "foundation",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-036",
+          "english": "Keep going straight.",
+          "spanish": "Siga derecho.",
+          "level": "everyday",
+          "context": "Giving directions"
+        },
+        {
+          "id": "everyday-039",
+          "english": "I don't know where I am.",
+          "spanish": "No sé dónde estoy.",
+          "level": "everyday"
+        },
+        {
+          "id": "everyday-040",
+          "english": "Can you show me on the map?",
+          "spanish": "¿Me puede mostrar en el mapa?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-001",
+          "english": "How do I get to the station?",
+          "spanish": "¿Cómo llego a la estación?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-002",
+          "english": "Is it near here?",
+          "spanish": "¿Está cerca de aquí?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-003",
+          "english": "Am I going the right way?",
+          "spanish": "¿Voy por buen camino?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-004",
+          "english": "Which street should I take?",
+          "spanish": "¿Qué calle debo tomar?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-005",
+          "english": "Do I turn here?",
+          "spanish": "¿Doy vuelta aquí?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-006",
+          "english": "At the next corner?",
+          "spanish": "¿En la próxima esquina?",
+          "level": "everyday",
+          "context": "Confirming where to turn"
+        },
+        {
+          "id": "asking-for-directions-007",
+          "english": "How many blocks is it?",
+          "spanish": "¿A cuántas cuadras está?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-008",
+          "english": "It's across from the pharmacy.",
+          "spanish": "Está enfrente de la farmacia.",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-009",
+          "english": "It's next to the supermarket.",
+          "spanish": "Está al lado del supermercado.",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-010",
+          "english": "You have to cross the street.",
+          "spanish": "Tiene que cruzar la calle.",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-011",
+          "english": "Is there another entrance?",
+          "spanish": "¿Hay otra entrada?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-012",
+          "english": "I think I went past it.",
+          "spanish": "Creo que ya me pasé.",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-013",
+          "english": "Could you repeat the street name?",
+          "spanish": "¿Puede repetir el nombre de la calle?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-014",
+          "english": "Is it before or after the bridge?",
+          "spanish": "¿Está antes o después del puente?",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-015",
+          "english": "I'm looking for this address.",
+          "spanish": "Estoy buscando esta dirección.",
+          "level": "everyday"
+        },
+        {
+          "id": "asking-for-directions-016",
+          "english": "How long does it take on foot?",
+          "spanish": "¿Cuánto se tarda a pie?",
+          "level": "everyday"
+        }
+      ]
+    }
+  ]
+}

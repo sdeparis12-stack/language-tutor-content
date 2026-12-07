@@ -573,3 +573,21 @@ English context note. Update the JSON and increment its integer `version` when
 publishing changes. Preserve IDs for typo corrections; use a new ID for a
 materially different expression. Both starter levels are mixed; adaptive
 reinforcement and difficulty selection are future app features.
+
+## Situational flashcard folders — December 7, 2026
+
+The folder-capable app reads `Flashcards/catalog.json`: the unchanged 60-card
+Everyday Spanish starter, plus Making plans, At the restaurant, and Asking for
+directions with 24 cards each. The three new pools add 52 expressions and reuse
+20 existing card IDs, for 112 distinct cards across the catalog.
+
+Choose a folder in Words & Expressions and start ten cards; Another 10 stays in
+the same folder. All folders work offline from the bundled catalog. Refresh Cards
+checks for newer catalog versions. Installing the new app is necessary to see
+the picker; older apps retain the unchanged starter-only feed.
+
+Edit `Drafts/Flashcards/situational-first-batch.md` and the catalog together. The
+catalog embeds ordered decks and their cards. Increment its version on updates
+and increment an affected deck's version when changing its content. Reused card
+IDs must have identical definitions in every folder. Grocery, trains and banking
+remain future additions, along with weighted reinforcement and phrasing difficulty.
