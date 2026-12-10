@@ -591,3 +591,16 @@ catalog embeds ordered decks and their cards. Increment its version on updates
 and increment an affected deck's version when changing its content. Reused card
 IDs must have identical definitions in every folder. Grocery, trains and banking
 remain future additions, along with weighted reinforcement and phrasing difficulty.
+
+## New verb batch — December 9, 2026
+
+Catalog revision 25 adds **1AP.1 — Llevar**, **1AQ.1 — Encontrar**, and
+**1AR.1 — Pensar**, all present and past, under **Verb Practice → Present & Past**.
+Tap **Refresh Lessons** in the app; no installation is needed.
+
+Each lesson has 44 attempts and 38 distinct sentences. Finish a 22-attempt present
+block before a 22-attempt past block; each has Easy, Medium and Hard support.
+Only the six longer connections repeat once. Contexts center on practical errands,
+people, missing items, useful places and plans. All prior lessons and archives
+remain intact. See [authoring notes](Drafts/VerbPractice/2026-12-09-llevar-encontrar-pensar.md)
+for forms, intentional stretches, validation and tuning guidance.

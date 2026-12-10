@@ -252,8 +252,29 @@
       "mode": "drill",
       "file": "Lessons/Refreshed/1ad_1_dar_present_past.md",
       "sha256": "b0f25aff898c3c2d982e3740bf017d51c6988a30d45c7d9dbfdcf6e2095e0142"
+    },
+    {
+      "id": "lesson_1ap_1_llevar_present_past",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/1ap_1_llevar_present_past.md",
+      "sha256": "54166e974392e8d2f9a20e9e89ae5776d3e072692fce248be90cb352ec9ffb7c"
+    },
+    {
+      "id": "lesson_1aq_1_encontrar_present_past",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/1aq_1_encontrar_present_past.md",
+      "sha256": "628188b96af02836f419ec7fb9b0c247f8759e58430dc54ddd85ad89c0461d7f"
+    },
+    {
+      "id": "lesson_1ar_1_pensar_present_past",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/1ar_1_pensar_present_past.md",
+      "sha256": "97f31af71e4f36b1911abd4042687827db5c926f9039630530a99eeed02e12b2"
     }
   ],
-  "catalogRevision": 24,
+  "catalogRevision": 25,
   "directoryFile": "lesson_directory.json"
 }

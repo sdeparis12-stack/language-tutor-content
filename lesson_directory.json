@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 24,
+  "catalogRevision": 25,
   "roots": [
     {
       "type": "folder",
@@ -171,6 +171,24 @@
               "entryId": "verbs-1al-1-tomar",
               "lessonId": "lesson_1al_1_tomar_present_past",
               "displaySubtitle": "Cycling, hobbies, the garden & getting around"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ap-1-llevar",
+              "lessonId": "lesson_1ap_1_llevar_present_past",
+              "displaySubtitle": "44 exercises · Present block → Past block"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1aq-1-encontrar",
+              "lessonId": "lesson_1aq_1_encontrar_present_past",
+              "displaySubtitle": "44 exercises · Present block → Past block"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ar-1-pensar",
+              "lessonId": "lesson_1ar_1_pensar_present_past",
+              "displaySubtitle": "44 exercises · Present block → Past block"
             }
           ]
         },
