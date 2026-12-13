@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "id": "scenario-restaurant-01",
+  "lessonVersion": 1,
+  "mode": "scenario",
+  "title": "At the Restaurant",
+  "partnerName": "Lucía",
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "A table for two",
+      "turns": [
+        {
+          "id": "turn-1",
+          "npcSpanish": "Buenas tardes. ¿Cuántos son?",
+          "englishObjective": "Say there are two of you and ask for a table outside.",
+          "canonicalResponse": "Somos dos. Una mesa afuera, por favor.",
+          "acceptedResponses": [
+            "Somos dos. Una mesa afuera, por favor.",
+            "Somos dos y queremos una mesa en la terraza.",
+            "Una mesa fuera, por favor. Somos dos personas."
+          ],
+          "requiredTargetForms": [
+            "somos"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "party",
+              "accepted": [
+                "dos",
+                "2"
+              ]
+            },
+            {
+              "id": "table",
+              "accepted": [
+                "mesa"
+              ]
+            },
+            {
+              "id": "outside",
+              "accepted": [
+                "afuera",
+                "fuera",
+                "terraza",
+                "exterior",
+                "aire libre"
+              ]
+            }
+          ],
+          "hints": [
+            "dos\nuna mesa\nafuera",
+            "somos",
+            "Somos _____. Una mesa _____, por favor.",
+            "Somos dos. Una mesa afuera, por favor."
+          ]
+        },
+        {
+          "id": "turn-2",
+          "npcSpanish": "Por aquí, por favor. ¿Qué les traigo de tomar?",
+          "englishObjective": "Ask if she can bring you both sparkling water. Use “nos” before the verb.",
+          "canonicalResponse": "¿Nos puede traer agua con gas?",
+          "acceptedResponses": [
+            "¿Nos puede traer agua con gas?",
+            "¿Nos podría traer agua con gas, por favor?",
+            "¿Nos puedes traer agua mineral con gas?"
+          ],
+          "requiredTargetForms": [
+            "traer"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "request",
+              "accepted": [
+                "puede",
+                "podría",
+                "puedes",
+                "podrías"
+              ]
+            },
+            {
+              "id": "water",
+              "accepted": [
+                "agua"
+              ]
+            },
+            {
+              "id": "sparkling",
+              "accepted": [
+                "gas",
+                "gaseosa",
+                "carbonatada"
+              ]
+            },
+            {
+              "id": "for us",
+              "accepted": [
+                "nos"
+              ]
+            }
+          ],
+          "hints": [
+            "nos\npuede\nagua\ncon gas",
+            "traer",
+            "¿Nos puede traer _____ con _____?",
+            "¿Nos puede traer agua con gas?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "Choosing a dish",
+      "turns": [
+        {
+          "id": "turn-3",
+          "npcSpanish": "Hoy tenemos pollo y pescado. ¿Ya saben qué van a pedir?",
+          "englishObjective": "Ask her which she recommends, the chicken or the fish. Use usted.",
+          "canonicalResponse": "¿Qué me recomienda, el pollo o el pescado?",
+          "acceptedResponses": [
+            "¿Qué me recomienda, el pollo o el pescado?",
+            "Entre el pollo y el pescado, ¿cuál recomienda?",
+            "¿Cuál nos recomienda, el pescado o el pollo?"
+          ],
+          "requiredTargetForms": [
+            "recomienda"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "chicken",
+              "accepted": [
+                "pollo"
+              ]
+            },
+            {
+              "id": "fish",
+              "accepted": [
+                "pescado"
+              ]
+            }
+          ],
+          "hints": [
+            "el pollo\nel pescado",
+            "recomienda",
+            "¿Qué me recomienda, _____ o _____?",
+            "¿Qué me recomienda, el pollo o el pescado?"
+          ]
+        },
+        {
+          "id": "turn-4",
+          "npcSpanish": "El pollo está muy bueno. Viene con arroz o con papas.",
+          "englishObjective": "Tell her you’re going to order the chicken with rice.",
+          "canonicalResponse": "Voy a pedir el pollo con arroz.",
+          "acceptedResponses": [
+            "Voy a pedir el pollo con arroz.",
+            "Yo voy a pedir pollo con arroz, por favor.",
+            "Voy a tomar el pollo con arroz."
+          ],
+          "requiredTargetForms": [
+            "voy"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "order",
+              "accepted": [
+                "pedir",
+                "tomar",
+                "ordenar"
+              ]
+            },
+            {
+              "id": "chicken",
+              "accepted": [
+                "pollo"
+              ]
+            },
+            {
+              "id": "rice",
+              "accepted": [
+                "arroz"
+              ]
+            }
+          ],
+          "hints": [
+            "pedir\nel pollo\ncon arroz",
+            "voy",
+            "Voy a _____ el pollo con _____.",
+            "Voy a pedir el pollo con arroz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "Fixing the order",
+      "turns": [
+        {
+          "id": "turn-5",
+          "npcSpanish": "Aquí tiene el pollo con papas. ¿Todo bien?",
+          "englishObjective": "Explain that you ordered rice but got potatoes.",
+          "canonicalResponse": "Pedí arroz, pero me trajeron papas.",
+          "acceptedResponses": [
+            "Pedí arroz, pero me trajeron papas.",
+            "Disculpe, pedí arroz y me dieron patatas.",
+            "Me trajo papas, pero yo pedí arroz."
+          ],
+          "requiredTargetForms": [
+            "pedí"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "rice",
+              "accepted": [
+                "arroz"
+              ]
+            },
+            {
+              "id": "received",
+              "accepted": [
+                "trajeron",
+                "trajo",
+                "trajiste",
+                "dieron",
+                "dio",
+                "recibí",
+                "llegaron",
+                "vino",
+                "viene",
+                "tengo"
+              ]
+            },
+            {
+              "id": "potatoes",
+              "accepted": [
+                "papas",
+                "patatas"
+              ]
+            }
+          ],
+          "hints": [
+            "arroz\nme trajeron\npapas",
+            "pedí",
+            "Pedí _____, pero me trajeron _____.",
+            "Pedí arroz, pero me trajeron papas."
+          ]
+        },
+        {
+          "id": "turn-6",
+          "npcSpanish": "Disculpe, aquí tiene el arroz. ¿Necesitan algo más?",
+          "englishObjective": "Ask if you can pay by card. Speak for both of you.",
+          "canonicalResponse": "¿Podemos pagar con tarjeta?",
+          "acceptedResponses": [
+            "¿Podemos pagar con tarjeta?",
+            "¿Podemos pagar con una tarjeta de crédito?",
+            "Sí, gracias. ¿Podemos pagar con tarjeta de débito?"
+          ],
+          "requiredTargetForms": [
+            "podemos",
+            "pagar"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "card",
+              "accepted": [
+                "tarjeta"
+              ]
+            }
+          ],
+          "hints": [
+            "con tarjeta",
+            "podemos\npagar",
+            "¿Podemos _____ con _____?",
+            "¿Podemos pagar con tarjeta?"
+          ]
+        }
+      ]
+    }
+  ],
+  "finalNPC": "Sí, claro. Ahora les traigo la cuenta. ¡Gracias por venir!"
+}

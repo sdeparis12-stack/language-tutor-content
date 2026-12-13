@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 25,
+  "catalogRevision": 26,
   "roots": [
     {
       "type": "folder",
@@ -303,6 +303,20 @@
           "lessonId": "scenario-visiting-friends-01",
           "displayTitle": "Visiting Friends",
           "displaySubtitle": "Three short scenes with María"
+        },
+        {
+          "type": "lesson",
+          "entryId": "situational-restaurant-01",
+          "lessonId": "scenario-restaurant-01",
+          "displayTitle": "At the Restaurant",
+          "displaySubtitle": "Order lunch, fix a mix-up and pay by card"
+        },
+        {
+          "type": "lesson",
+          "entryId": "situational-train-station-01",
+          "lessonId": "scenario-train-station-01",
+          "displayTitle": "At the Train Station",
+          "displaySubtitle": "Buy tickets, miss a train and find the right platform"
         }
       ]
     }

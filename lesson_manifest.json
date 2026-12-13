@@ -273,8 +273,22 @@
       "mode": "drill",
       "file": "Lessons/1ar_1_pensar_present_past.md",
       "sha256": "97f31af71e4f36b1911abd4042687827db5c926f9039630530a99eeed02e12b2"
+    },
+    {
+      "id": "scenario-restaurant-01",
+      "lessonVersion": 1,
+      "mode": "scenario",
+      "file": "Lessons/scenario-restaurant-01.json",
+      "sha256": "6e95097b6a5cf9c37005d7934298b400f914e139993a7f903e5b51cdf39e7e28"
+    },
+    {
+      "id": "scenario-train-station-01",
+      "lessonVersion": 1,
+      "mode": "scenario",
+      "file": "Lessons/scenario-train-station-01.json",
+      "sha256": "f56fd5834aed0ccaf63590b193b5c80792913b2f043751cec71796d0dc3bb3a5"
     }
   ],
-  "catalogRevision": 25,
+  "catalogRevision": 26,
   "directoryFile": "lesson_directory.json"
 }

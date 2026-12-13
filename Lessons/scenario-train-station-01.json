@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "scenario-train-station-01",
+  "lessonVersion": 1,
+  "mode": "scenario",
+  "title": "At the Train Station",
+  "partnerName": "Elena",
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "Buying tickets",
+      "turns": [
+        {
+          "id": "turn-1",
+          "npcSpanish": "Buenos días. ¿Adónde viajan?",
+          "englishObjective": "Say you need two tickets to Valencia. Use “we.”",
+          "canonicalResponse": "Necesitamos dos billetes para Valencia.",
+          "acceptedResponses": [
+            "Necesitamos dos billetes para Valencia.",
+            "Necesitamos dos boletos a Valencia, por favor.",
+            "Para Valencia necesitamos dos pasajes."
+          ],
+          "requiredTargetForms": [
+            "necesitamos"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "quantity",
+              "accepted": [
+                "dos",
+                "2"
+              ]
+            },
+            {
+              "id": "tickets",
+              "accepted": [
+                "billetes",
+                "boletos",
+                "pasajes",
+                "tickets"
+              ]
+            },
+            {
+              "id": "destination",
+              "accepted": [
+                "Valencia"
+              ]
+            }
+          ],
+          "hints": [
+            "dos\nbilletes\npara Valencia",
+            "necesitamos",
+            "Necesitamos _____ billetes para _____.",
+            "Necesitamos dos billetes para Valencia."
+          ]
+        },
+        {
+          "id": "turn-2",
+          "npcSpanish": "¿Solo ida o ida y vuelta?",
+          "englishObjective": "Say you’re both going to come back on Sunday.",
+          "canonicalResponse": "Vamos a volver el domingo.",
+          "acceptedResponses": [
+            "Vamos a volver el domingo.",
+            "El domingo vamos a regresar.",
+            "Ida y vuelta, por favor. Vamos a volver el domingo."
+          ],
+          "requiredTargetForms": [
+            "vamos"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "return",
+              "accepted": [
+                "volver",
+                "regresar"
+              ]
+            },
+            {
+              "id": "day",
+              "accepted": [
+                "domingo"
+              ]
+            }
+          ],
+          "hints": [
+            "volver\nel domingo",
+            "vamos",
+            "Vamos a _____ el _____.",
+            "Vamos a volver el domingo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "Picking a train",
+      "turns": [
+        {
+          "id": "turn-3",
+          "npcSpanish": "Hay varios trenes a Valencia hoy. ¿Cuál prefieren?",
+          "englishObjective": "Ask what time the next train leaves.",
+          "canonicalResponse": "¿A qué hora sale el próximo tren?",
+          "acceptedResponses": [
+            "¿A qué hora sale el próximo tren?",
+            "¿Cuándo sale el siguiente tren?",
+            "¿El próximo tren a qué hora sale?"
+          ],
+          "requiredTargetForms": [
+            "sale"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "time",
+              "accepted": [
+                "qué hora",
+                "cuándo"
+              ]
+            },
+            {
+              "id": "next",
+              "accepted": [
+                "próximo",
+                "siguiente"
+              ]
+            },
+            {
+              "id": "train",
+              "accepted": [
+                "tren"
+              ]
+            }
+          ],
+          "hints": [
+            "a qué hora\nel próximo\ntren",
+            "sale",
+            "¿A qué hora sale el _____ _____?",
+            "¿A qué hora sale el próximo tren?"
+          ]
+        },
+        {
+          "id": "turn-4",
+          "npcSpanish": "Sale en media hora. Todavía quedan asientos.",
+          "englishObjective": "Ask if the two of you can sit together.",
+          "canonicalResponse": "¿Podemos sentarnos juntos?",
+          "acceptedResponses": [
+            "¿Podemos sentarnos juntos?",
+            "¿Nos podemos sentar juntos?",
+            "¿Podemos sentarnos juntas?"
+          ],
+          "requiredTargetForms": [
+            "podemos"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "sit",
+              "accepted": [
+                "sentarnos",
+                "sentar"
+              ]
+            },
+            {
+              "id": "together",
+              "accepted": [
+                "juntos",
+                "juntas",
+                "uno al lado del otro",
+                "una al lado de la otra"
+              ]
+            }
+          ],
+          "hints": [
+            "sentarnos\njuntos",
+            "podemos",
+            "¿Podemos _____ _____?",
+            "¿Podemos sentarnos juntos?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "Back at the counter",
+      "turns": [
+        {
+          "id": "turn-5",
+          "npcSpanish": "¡Qué sorpresa verlos otra vez! ¿Qué pasó?",
+          "englishObjective": "Say you missed the train and ask if you can change your tickets. Use “we.”",
+          "canonicalResponse": "Perdimos el tren. ¿Podemos cambiar los billetes?",
+          "acceptedResponses": [
+            "Perdimos el tren. ¿Podemos cambiar los billetes?",
+            "Perdimos el tren. ¿Podemos cambiar nuestros boletos?",
+            "¿Podemos cambiar los pasajes? Es que perdimos el tren."
+          ],
+          "requiredTargetForms": [
+            "perdimos",
+            "podemos"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "train",
+              "accepted": [
+                "tren"
+              ]
+            },
+            {
+              "id": "change",
+              "accepted": [
+                "cambiar"
+              ]
+            },
+            {
+              "id": "tickets",
+              "accepted": [
+                "billetes",
+                "boletos",
+                "pasajes",
+                "tickets"
+              ]
+            }
+          ],
+          "hints": [
+            "el tren\ncambiar\nlos billetes",
+            "perdimos\npodemos",
+            "Perdimos el _____. ¿Podemos _____ los _____?",
+            "Perdimos el tren. ¿Podemos cambiar los billetes?"
+          ]
+        },
+        {
+          "id": "turn-6",
+          "npcSpanish": "Sí, ya tienen dos plazas en el siguiente tren.",
+          "englishObjective": "Ask which platform the train to Valencia leaves from.",
+          "canonicalResponse": "¿De qué andén sale el tren a Valencia?",
+          "acceptedResponses": [
+            "¿De qué andén sale el tren a Valencia?",
+            "¿De qué vía sale el tren para Valencia?",
+            "¿El tren para Valencia de qué andén sale?"
+          ],
+          "requiredTargetForms": [
+            "sale"
+          ],
+          "requiredConcepts": [
+            {
+              "id": "which",
+              "accepted": [
+                "qué",
+                "cuál"
+              ]
+            },
+            {
+              "id": "platform",
+              "accepted": [
+                "andén",
+                "vía",
+                "plataforma"
+              ]
+            },
+            {
+              "id": "train",
+              "accepted": [
+                "tren"
+              ]
+            },
+            {
+              "id": "destination",
+              "accepted": [
+                "Valencia"
+              ]
+            }
+          ],
+          "hints": [
+            "de qué\nandén\nel tren\na Valencia",
+            "sale",
+            "¿De qué _____ sale el tren a _____?",
+            "¿De qué andén sale el tren a Valencia?"
+          ]
+        }
+      ]
+    }
+  ],
+  "finalNPC": "Sale del andén cuatro. ¡Buen viaje a Valencia!"
+}
