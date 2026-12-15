@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 26,
+  "catalogRevision": 27,
   "roots": [
     {
       "type": "folder",
@@ -54,8 +54,14 @@
           "type": "folder",
           "id": "verb-present-past",
           "title": "Present & Past",
-          "description": "Refreshed lessons 1W.1–1AD.1 are first, in lesson order.",
+          "description": "Start with Venir, then explore refreshed lessons 1W.1–1AD.1.",
           "children": [
+            {
+              "type": "lesson",
+              "entryId": "verbs-venir-refreshed",
+              "lessonId": "lesson_venir_01_refreshed",
+              "displaySubtitle": "44 exercises · vengo / venimos, then vine / vinimos"
+            },
             {
               "type": "lesson",
               "entryId": "verbs-1w_1_traer_present_past-refreshed",
@@ -120,11 +126,6 @@
               "type": "lesson",
               "entryId": "verbs-poder",
               "lessonId": "prototype-2f-poder-present"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-venir",
-              "lessonId": "lesson_venir_01"
             },
             {
               "type": "lesson",
@@ -287,6 +288,11 @@
               "type": "lesson",
               "entryId": "verbs-1ad-1-dar",
               "lessonId": "lesson_1ad_1_dar_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-venir",
+              "lessonId": "lesson_venir_01"
             }
           ]
         }
@@ -302,21 +308,63 @@
           "entryId": "situational-visiting-friends-01",
           "lessonId": "scenario-visiting-friends-01",
           "displayTitle": "Visiting Friends",
-          "displaySubtitle": "Three short scenes with María"
+          "displaySubtitle": "Three short scenes with María",
+          "brushUps": [
+            {
+              "lessonId": "lesson_venir_01_refreshed",
+              "cue": "Vengo / vine · coming today or yesterday"
+            },
+            {
+              "lessonId": "lesson_1w_1_traer_present_past_refreshed",
+              "cue": "Traigo / traje · what you bring"
+            },
+            {
+              "lessonId": "lesson_1x_1_poner_present_past_refreshed",
+              "cue": "Puse / pusimos · where things went"
+            }
+          ]
         },
         {
           "type": "lesson",
           "entryId": "situational-restaurant-01",
           "lessonId": "scenario-restaurant-01",
           "displayTitle": "At the Restaurant",
-          "displaySubtitle": "Order lunch, fix a mix-up and pay by card"
+          "displaySubtitle": "Order lunch, fix a mix-up and pay by card",
+          "brushUps": [
+            {
+              "lessonId": "lesson_1ab_1_poder_present_past_refreshed",
+              "cue": "¿Podemos…? · asking to pay"
+            },
+            {
+              "lessonId": "lesson_1ac_1_ir_present_past_refreshed",
+              "cue": "Voy a… · ordering a dish"
+            },
+            {
+              "lessonId": "lesson_1w_1_traer_present_past_refreshed",
+              "cue": "Traer · asking for a drink"
+            }
+          ]
         },
         {
           "type": "lesson",
           "entryId": "situational-train-station-01",
           "lessonId": "scenario-train-station-01",
           "displayTitle": "At the Train Station",
-          "displaySubtitle": "Buy tickets, miss a train and find the right platform"
+          "displaySubtitle": "Buy tickets, miss a train and find the right platform",
+          "brushUps": [
+            {
+              "lessonId": "lesson_1ac_1_ir_present_past_refreshed",
+              "cue": "Vamos a… · planning your return"
+            },
+            {
+              "lessonId": "lesson_1ab_1_poder_present_past_refreshed",
+              "cue": "¿Podemos…? · changing tickets"
+            },
+            {
+              "lessonId": "lesson_1aj_1_salir_present_past",
+              "cue": "Salgo / salimos · for a train, use sale"
+            }
+          ]
         }
       ]
     }

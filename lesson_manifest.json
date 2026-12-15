@@ -287,8 +287,15 @@
       "mode": "scenario",
       "file": "Lessons/scenario-train-station-01.json",
       "sha256": "f56fd5834aed0ccaf63590b193b5c80792913b2f043751cec71796d0dc3bb3a5"
+    },
+    {
+      "id": "lesson_venir_01_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/venir-01.md",
+      "sha256": "5bcd3a935be4275c803b5a1c6d885c2fcdc54fb30c846fa631be314f32416b26"
     }
   ],
-  "catalogRevision": 26,
+  "catalogRevision": 27,
   "directoryFile": "lesson_directory.json"
 }
