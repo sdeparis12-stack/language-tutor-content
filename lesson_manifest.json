@@ -294,8 +294,22 @@
       "mode": "drill",
       "file": "Lessons/Refreshed/venir-01.md",
       "sha256": "5bcd3a935be4275c803b5a1c6d885c2fcdc54fb30c846fa631be314f32416b26"
+    },
+    {
+      "id": "lesson_poder_everyday_01_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/poder-everyday-01.md",
+      "sha256": "08f4d22776d696547dfdc02e1289d892c6feec501128bf86f0d3d7cbb80fece7"
+    },
+    {
+      "id": "lesson_poder_plans_01_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/poder-plans-01.md",
+      "sha256": "8e06268fd1db7d2cd0aa5b2809560ee528d89d3d35a81a74464f71f7ef4b2265"
     }
   ],
-  "catalogRevision": 27,
+  "catalogRevision": 28,
   "directoryFile": "lesson_directory.json"
 }

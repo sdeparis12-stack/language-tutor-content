@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 27,
+  "catalogRevision": 28,
   "roots": [
     {
       "type": "folder",
@@ -54,8 +54,20 @@
           "type": "folder",
           "id": "verb-present-past",
           "title": "Present & Past",
-          "description": "Start with Venir, then explore refreshed lessons 1W.1–1AD.1.",
+          "description": "Poder and Venir start with present forms, then move to the past.",
           "children": [
+            {
+              "type": "lesson",
+              "entryId": "verbs-poder-everyday-refreshed",
+              "lessonId": "lesson_poder_everyday_01_refreshed",
+              "displaySubtitle": "44 exercises · puedo / podemos, then pude / pudimos"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-poder-plans-refreshed",
+              "lessonId": "lesson_poder_plans_01_refreshed",
+              "displaySubtitle": "44 exercises · puedo / podemos, then pude / pudimos"
+            },
             {
               "type": "lesson",
               "entryId": "verbs-venir-refreshed",
@@ -121,16 +133,6 @@
               "entryId": "verbs-1ad_1_dar_present_past-refreshed",
               "lessonId": "lesson_1ad_1_dar_present_past_refreshed",
               "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-poder",
-              "lessonId": "prototype-2f-poder-present"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-poder-plans",
-              "lessonId": "lesson_poder_plans_01"
             },
             {
               "type": "lesson",
@@ -293,6 +295,16 @@
               "type": "lesson",
               "entryId": "verbs-venir",
               "lessonId": "lesson_venir_01"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-poder",
+              "lessonId": "prototype-2f-poder-present"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-poder-plans",
+              "lessonId": "lesson_poder_plans_01"
             }
           ]
         }
