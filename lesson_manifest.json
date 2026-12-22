@@ -308,8 +308,29 @@
       "mode": "drill",
       "file": "Lessons/Refreshed/poder-plans-01.md",
       "sha256": "8e06268fd1db7d2cd0aa5b2809560ee528d89d3d35a81a74464f71f7ef4b2265"
+    },
+    {
+      "id": "lesson_1ae_1_ver_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1ae_1_ver_present_past.md",
+      "sha256": "911b9f0611a337f5609b98045a1863397ab9af6615e6113d2d73632c2e7c0f1e"
+    },
+    {
+      "id": "lesson_1af_1_decir_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1af_1_decir_present_past.md",
+      "sha256": "f756fcdeed430f638e65c22ffcc7bd1e95268b373392f4f23d716d5bcf840f5b"
+    },
+    {
+      "id": "lesson_1ag_1_querer_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1ag_1_querer_present_past.md",
+      "sha256": "1f6f5907d361b5fc4ac05ecd9bff28251fc37a031fec7fbf4a9970162b9cef08"
     }
   ],
-  "catalogRevision": 28,
+  "catalogRevision": 29,
   "directoryFile": "lesson_directory.json"
 }

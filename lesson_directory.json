@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 28,
+  "catalogRevision": 29,
   "roots": [
     {
       "type": "folder",
@@ -136,18 +136,21 @@
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1ae-1-ver",
-              "lessonId": "lesson_1ae_1_ver_present_past"
+              "entryId": "verbs-1ae-1-ver-refreshed",
+              "lessonId": "lesson_1ae_1_ver_present_past_refreshed",
+              "displaySubtitle": "44 exercises · veo / vemos, then vi / vimos"
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1af-1-decir",
-              "lessonId": "lesson_1af_1_decir_present_past"
+              "entryId": "verbs-1af-1-decir-refreshed",
+              "lessonId": "lesson_1af_1_decir_present_past_refreshed",
+              "displaySubtitle": "44 exercises · digo / decimos, then dije / dijimos"
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1ag-1-querer",
-              "lessonId": "lesson_1ag_1_querer_present_past"
+              "entryId": "verbs-1ag-1-querer-refreshed",
+              "lessonId": "lesson_1ag_1_querer_present_past_refreshed",
+              "displaySubtitle": "44 exercises · quiero / queremos, then quise / quisimos"
             },
             {
               "type": "lesson",
@@ -305,6 +308,21 @@
               "type": "lesson",
               "entryId": "verbs-poder-plans",
               "lessonId": "lesson_poder_plans_01"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ae-1-ver",
+              "lessonId": "lesson_1ae_1_ver_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1af-1-decir",
+              "lessonId": "lesson_1af_1_decir_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ag-1-querer",
+              "lessonId": "lesson_1ag_1_querer_present_past"
             }
           ]
         }
