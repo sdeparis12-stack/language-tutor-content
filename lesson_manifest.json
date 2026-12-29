@@ -901,8 +901,29 @@
         "theme": "Departures and outings",
         "archived": false
       }
+    },
+    {
+      "id": "unit_review_02_everyday_choices",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/unit-review-02-everyday-choices.md",
+      "sha256": "84ec191fb1a7cdd9781a69c6290c084762c007edb2fbdc4134626e5a7ba34c52",
+      "curriculum": {
+        "verbs": [
+          "tomar",
+          "llevar",
+          "encontrar",
+          "pensar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite review",
+        "unit": "core-4",
+        "sequence": 2,
+        "theme": "Everyday choices and getting around",
+        "archived": false
+      }
     }
   ],
-  "catalogRevision": 31,
+  "catalogRevision": 32,
   "directoryFile": "lesson_directory.json"
 }

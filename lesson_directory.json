@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 31,
+  "catalogRevision": 32,
   "roots": [
     {
       "type": "folder",
@@ -230,6 +230,13 @@
           "lessonId": "unit_review_01_mixed_verbs_present_past",
           "displaySubtitle": "Eight verbs · 48 exercises",
           "displayTitle": "01 · Present & past"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-unit-review-02",
+          "lessonId": "unit_review_02_everyday_choices",
+          "displayTitle": "02 · Everyday choices",
+          "displaySubtitle": "Tomar · Llevar · Encontrar · Pensar"
         }
       ]
     },
