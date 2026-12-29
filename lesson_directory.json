@@ -1,50 +1,7 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 30,
+  "catalogRevision": 31,
   "roots": [
-    {
-      "type": "folder",
-      "id": "learn-by-level",
-      "title": "Learn by Level",
-      "children": [
-        {
-          "type": "folder",
-          "id": "a1",
-          "title": "A1 — Beginner",
-          "children": [
-            {
-              "type": "lesson",
-              "entryId": "a1-poder",
-              "lessonId": "prototype-2f-poder-present"
-            },
-            {
-              "type": "lesson",
-              "entryId": "a1-poder-plans",
-              "lessonId": "lesson_poder_plans_01"
-            }
-          ]
-        },
-        {
-          "type": "folder",
-          "id": "b1",
-          "title": "B1 — Intermediate",
-          "children": [
-            {
-              "type": "folder",
-              "id": "past-tense",
-              "title": "Past Tense",
-              "children": [
-                {
-                  "type": "lesson",
-                  "entryId": "b1-venir",
-                  "lessonId": "lesson_venir_01"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "type": "folder",
       "id": "verb-practice",
@@ -54,295 +11,225 @@
           "type": "folder",
           "id": "verb-present-past",
           "title": "Present & Past",
-          "description": "Poder and Venir start with present forms, then move to the past.",
           "children": [
             {
               "type": "lesson",
               "entryId": "verbs-poder-everyday-refreshed",
               "lessonId": "lesson_poder_everyday_01_refreshed",
-              "displaySubtitle": "44 exercises · puedo / podemos, then pude / pudimos"
+              "displaySubtitle": "puedo / podemos · pude / pudimos",
+              "displayTitle": "01 · Poder — Everyday requests"
             },
             {
               "type": "lesson",
               "entryId": "verbs-poder-plans-refreshed",
               "lessonId": "lesson_poder_plans_01_refreshed",
-              "displaySubtitle": "44 exercises · puedo / podemos, then pude / pudimos"
+              "displaySubtitle": "puedo / podemos · pude / pudimos",
+              "displayTitle": "02 · Poder — Making plans"
             },
             {
               "type": "lesson",
               "entryId": "verbs-venir-refreshed",
               "lessonId": "lesson_venir_01_refreshed",
-              "displaySubtitle": "44 exercises · vengo / venimos, then vine / vinimos"
+              "displaySubtitle": "vengo / venimos · vine / vinimos",
+              "displayTitle": "03 · Venir — To come"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1w_1_traer_present_past-refreshed",
               "lessonId": "lesson_1w_1_traer_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "traigo / traemos · traje / trajimos",
+              "displayTitle": "04 · Traer — To bring"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1w_2_traer_connections-refreshed",
               "lessonId": "lesson_1w_2_traer_connections_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "traigo / traemos · traje / trajimos",
+              "displayTitle": "05 · Traer — Giving reasons"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1w_3_traer_stories-refreshed",
               "lessonId": "lesson_1w_3_traer_stories_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "traigo / traemos · traje / trajimos",
+              "displayTitle": "06 · Traer — Short stories"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1x_1_poner_present_past-refreshed",
               "lessonId": "lesson_1x_1_poner_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "pongo / ponemos · puse / pusimos",
+              "displayTitle": "07 · Poner — To put or set"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1y_1_tener_present_past-refreshed",
               "lessonId": "lesson_1y_1_tener_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "tengo / tenemos · tuve / tuvimos",
+              "displayTitle": "08 · Tener — To have"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1z_1_estar_present_past-refreshed",
               "lessonId": "lesson_1z_1_estar_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "estoy / estamos · estuve / estuvimos",
+              "displayTitle": "09 · Estar — To be"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1aa_1_hacer_present_past-refreshed",
               "lessonId": "lesson_1aa_1_hacer_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "hago / hacemos · hice / hicimos",
+              "displayTitle": "10 · Hacer — To do or make"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ab_1_poder_present_past-refreshed",
               "lessonId": "lesson_1ab_1_poder_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "puedo / podemos · pude / pudimos",
+              "displayTitle": "11 · Poder — What you can do"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ac_1_ir_present_past-refreshed",
               "lessonId": "lesson_1ac_1_ir_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "voy / vamos · fui / fuimos",
+              "displayTitle": "12 · Ir — To go"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ad_1_dar_present_past-refreshed",
               "lessonId": "lesson_1ad_1_dar_present_past_refreshed",
-              "displaySubtitle": "Refreshed · 44 exercises · Easy → Medium → Hard"
+              "displaySubtitle": "doy / damos · di / dimos",
+              "displayTitle": "13 · Dar — To give"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ae-1-ver-refreshed",
               "lessonId": "lesson_1ae_1_ver_present_past_refreshed",
-              "displaySubtitle": "44 exercises · veo / vemos, then vi / vimos"
+              "displaySubtitle": "veo / vemos · vi / vimos",
+              "displayTitle": "14 · Ver — To see or watch"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1af-1-decir-refreshed",
               "lessonId": "lesson_1af_1_decir_present_past_refreshed",
-              "displaySubtitle": "44 exercises · digo / decimos, then dije / dijimos"
+              "displaySubtitle": "digo / decimos · dije / dijimos",
+              "displayTitle": "15 · Decir — To say or tell"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ag-1-querer-refreshed",
               "lessonId": "lesson_1ag_1_querer_present_past_refreshed",
-              "displaySubtitle": "44 exercises · quiero / queremos, then quise / quisimos"
+              "displaySubtitle": "quiero / queremos · quise / quisimos",
+              "displayTitle": "16 · Querer — To want"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ah-1-saber-refreshed",
               "lessonId": "lesson_1ah_1_saber_present_past_refreshed",
-              "displaySubtitle": "44 exercises · sé / sabemos, then supe / supimos"
+              "displaySubtitle": "sé / sabemos · supe / supimos",
+              "displayTitle": "17 · Saber — To know"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ai-1-hablar-refreshed",
               "lessonId": "lesson_1ai_1_hablar_present_past_refreshed",
-              "displaySubtitle": "44 exercises · hablo / hablamos, then hablé / hablamos"
+              "displaySubtitle": "hablo / hablamos · hablé / hablamos",
+              "displayTitle": "18 · Hablar — To speak"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1aj-1-salir-refreshed",
               "lessonId": "lesson_1aj_1_salir_present_past_refreshed",
-              "displaySubtitle": "44 exercises · salgo / salimos, then salí / salimos"
+              "displaySubtitle": "salgo / salimos · salí / salimos",
+              "displayTitle": "19 · Salir — To leave or go out"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ak-1-llegar",
-              "lessonId": "lesson_1ak_1_llegar_present_past"
+              "lessonId": "lesson_1ak_1_llegar_present_past",
+              "displayTitle": "20 · Llegar — To arrive",
+              "displaySubtitle": "llego / llegamos · llegué / llegamos"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1al-1-tomar",
               "lessonId": "lesson_1al_1_tomar_present_past",
-              "displaySubtitle": "Cycling, hobbies, the garden & getting around"
+              "displaySubtitle": "tomo / tomamos · tomé / tomamos",
+              "displayTitle": "21 · Tomar — To take or drink"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ap-1-llevar",
               "lessonId": "lesson_1ap_1_llevar_present_past",
-              "displaySubtitle": "44 exercises · Present block → Past block"
+              "displaySubtitle": "llevo / llevamos · llevé / llevamos",
+              "displayTitle": "22 · Llevar — To take or carry"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1aq-1-encontrar",
               "lessonId": "lesson_1aq_1_encontrar_present_past",
-              "displaySubtitle": "44 exercises · Present block → Past block"
+              "displaySubtitle": "encuentro / encontramos · encontré / encontramos",
+              "displayTitle": "23 · Encontrar — To find"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ar-1-pensar",
               "lessonId": "lesson_1ar_1_pensar_present_past",
-              "displaySubtitle": "44 exercises · Present block → Past block"
+              "displaySubtitle": "pienso / pensamos · pensé / pensamos",
+              "displayTitle": "24 · Pensar — To think or plan"
             }
           ]
         },
         {
           "type": "folder",
           "id": "verb-future",
-          "title": "Future & Time Switching",
-          "description": "Plans, time contrasts and the simple future.",
+          "title": "Future",
           "children": [
             {
               "type": "lesson",
               "entryId": "verbs-1am-1-hablar_future_plans",
               "lessonId": "lesson_1am_1_hablar_future_plans",
-              "displaySubtitle": "Voy a hablar / Vamos a hablar"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1an-1-salir_yesterday_today_tomorrow",
-              "lessonId": "lesson_1an_1_salir_yesterday_today_tomorrow",
-              "displaySubtitle": "Salí / Salgo / Voy a salir"
+              "displaySubtitle": "voy a hablar / vamos a hablar",
+              "displayTitle": "01 · Hablar — Going to speak"
             },
             {
               "type": "lesson",
               "entryId": "verbs-1ao-1-tomar_simple_future",
               "lessonId": "lesson_1ao_1_tomar_simple_future",
-              "displaySubtitle": "Tomaré / Tomaremos — I will / We will"
+              "displaySubtitle": "tomaré / tomaremos",
+              "displayTitle": "02 · Tomar — Will take or drink"
             }
           ]
         },
         {
           "type": "folder",
-          "id": "verb-reviews",
-          "title": "Unit Reviews",
-          "description": "Mixed practice across familiar verbs.",
+          "id": "verb-mixed",
+          "title": "Mixed Tenses",
           "children": [
             {
               "type": "lesson",
-              "entryId": "verbs-unit-review-01",
-              "lessonId": "unit_review_01_mixed_verbs_present_past",
-              "displaySubtitle": "Easy → Medium → Hard · 48 exercises"
+              "entryId": "verbs-1an-1-salir_yesterday_today_tomorrow",
+              "lessonId": "lesson_1an_1_salir_yesterday_today_tomorrow",
+              "displaySubtitle": "salí · salgo · voy a salir",
+              "displayTitle": "01 · Salir — Yesterday, today and tomorrow"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "id": "verb-reviews",
+      "title": "Unit Reviews",
+      "children": [
         {
-          "type": "folder",
-          "id": "verb-archive-originals",
-          "title": "Archive — Original Lessons",
-          "description": "Original versions with their existing progress. Refreshed versions are in Present & Past.",
-          "children": [
-            {
-              "type": "lesson",
-              "entryId": "verbs-1w-1-traer",
-              "lessonId": "lesson_1w_1_traer_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1w-2-traer",
-              "lessonId": "lesson_1w_2_traer_connections"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1w-3-traer",
-              "lessonId": "lesson_1w_3_traer_stories"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1x-1-poner",
-              "lessonId": "lesson_1x_1_poner_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1y-1-tener",
-              "lessonId": "lesson_1y_1_tener_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1z-1-estar",
-              "lessonId": "lesson_1z_1_estar_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1aa-1-hacer",
-              "lessonId": "lesson_1aa_1_hacer_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ab-1-poder",
-              "lessonId": "lesson_1ab_1_poder_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ac-1-ir",
-              "lessonId": "lesson_1ac_1_ir_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ad-1-dar",
-              "lessonId": "lesson_1ad_1_dar_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-venir",
-              "lessonId": "lesson_venir_01"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-poder",
-              "lessonId": "prototype-2f-poder-present"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-poder-plans",
-              "lessonId": "lesson_poder_plans_01"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ae-1-ver",
-              "lessonId": "lesson_1ae_1_ver_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1af-1-decir",
-              "lessonId": "lesson_1af_1_decir_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ag-1-querer",
-              "lessonId": "lesson_1ag_1_querer_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ah-1-saber",
-              "lessonId": "lesson_1ah_1_saber_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1ai-1-hablar",
-              "lessonId": "lesson_1ai_1_hablar_present_past"
-            },
-            {
-              "type": "lesson",
-              "entryId": "verbs-1aj-1-salir",
-              "lessonId": "lesson_1aj_1_salir_present_past"
-            }
-          ]
+          "type": "lesson",
+          "entryId": "verbs-unit-review-01",
+          "lessonId": "unit_review_01_mixed_verbs_present_past",
+          "displaySubtitle": "Eight verbs · 48 exercises",
+          "displayTitle": "01 · Present & past"
         }
       ]
     },
@@ -355,7 +242,7 @@
           "type": "lesson",
           "entryId": "situational-visiting-friends-01",
           "lessonId": "scenario-visiting-friends-01",
-          "displayTitle": "Visiting Friends",
+          "displayTitle": "01 · Visiting Friends",
           "displaySubtitle": "Three short scenes with María",
           "brushUps": [
             {
@@ -376,7 +263,7 @@
           "type": "lesson",
           "entryId": "situational-restaurant-01",
           "lessonId": "scenario-restaurant-01",
-          "displayTitle": "At the Restaurant",
+          "displayTitle": "02 · At the Restaurant",
           "displaySubtitle": "Order lunch, fix a mix-up and pay by card",
           "brushUps": [
             {
@@ -397,7 +284,7 @@
           "type": "lesson",
           "entryId": "situational-train-station-01",
           "lessonId": "scenario-train-station-01",
-          "displayTitle": "At the Train Station",
+          "displayTitle": "03 · At the Train Station",
           "displaySubtitle": "Buy tickets, miss a train and find the right platform",
           "brushUps": [
             {
@@ -413,6 +300,147 @@
               "cue": "Salgo / salimos · for a train, use sale"
             }
           ]
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "id": "verb-archive-originals",
+      "title": "Archive",
+      "description": "Original lessons and their saved progress.",
+      "children": [
+        {
+          "type": "lesson",
+          "entryId": "verbs-poder",
+          "lessonId": "prototype-2f-poder-present",
+          "displayTitle": "01 · Poder — Everyday requests",
+          "displaySubtitle": "puedo / podemos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-poder-plans",
+          "lessonId": "lesson_poder_plans_01",
+          "displayTitle": "02 · Poder — Making plans",
+          "displaySubtitle": "puedo / podemos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-venir",
+          "lessonId": "lesson_venir_01",
+          "displayTitle": "03 · Venir — To come",
+          "displaySubtitle": "vine / vinimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1w-1-traer",
+          "lessonId": "lesson_1w_1_traer_present_past",
+          "displayTitle": "04 · Traer — To bring",
+          "displaySubtitle": "traigo / traemos · traje / trajimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1w-2-traer",
+          "lessonId": "lesson_1w_2_traer_connections",
+          "displayTitle": "05 · Traer — Giving reasons",
+          "displaySubtitle": "traigo / traemos · traje / trajimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1w-3-traer",
+          "lessonId": "lesson_1w_3_traer_stories",
+          "displayTitle": "06 · Traer — Short stories",
+          "displaySubtitle": "traigo / traemos · traje / trajimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1x-1-poner",
+          "lessonId": "lesson_1x_1_poner_present_past",
+          "displayTitle": "07 · Poner — To put or set",
+          "displaySubtitle": "pongo / ponemos · puse / pusimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1y-1-tener",
+          "lessonId": "lesson_1y_1_tener_present_past",
+          "displayTitle": "08 · Tener — To have",
+          "displaySubtitle": "tengo / tenemos · tuve / tuvimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1z-1-estar",
+          "lessonId": "lesson_1z_1_estar_present_past",
+          "displayTitle": "09 · Estar — To be",
+          "displaySubtitle": "estoy / estamos · estuve / estuvimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1aa-1-hacer",
+          "lessonId": "lesson_1aa_1_hacer_present_past",
+          "displayTitle": "10 · Hacer — To do or make",
+          "displaySubtitle": "hago / hacemos · hice / hicimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ab-1-poder",
+          "lessonId": "lesson_1ab_1_poder_present_past",
+          "displayTitle": "11 · Poder — What you can do",
+          "displaySubtitle": "puedo / podemos · pude / pudimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ac-1-ir",
+          "lessonId": "lesson_1ac_1_ir_present_past",
+          "displayTitle": "12 · Ir — To go",
+          "displaySubtitle": "voy / vamos · fui / fuimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ad-1-dar",
+          "lessonId": "lesson_1ad_1_dar_present_past",
+          "displayTitle": "13 · Dar — To give",
+          "displaySubtitle": "doy / damos · di / dimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ae-1-ver",
+          "lessonId": "lesson_1ae_1_ver_present_past",
+          "displayTitle": "14 · Ver — To see or watch",
+          "displaySubtitle": "veo / vemos · vi / vimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1af-1-decir",
+          "lessonId": "lesson_1af_1_decir_present_past",
+          "displayTitle": "15 · Decir — To say or tell",
+          "displaySubtitle": "digo / decimos · dije / dijimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ag-1-querer",
+          "lessonId": "lesson_1ag_1_querer_present_past",
+          "displayTitle": "16 · Querer — To want",
+          "displaySubtitle": "quiero / queremos · quise / quisimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ah-1-saber",
+          "lessonId": "lesson_1ah_1_saber_present_past",
+          "displayTitle": "17 · Saber — To know",
+          "displaySubtitle": "sé / sabemos · supe / supimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ai-1-hablar",
+          "lessonId": "lesson_1ai_1_hablar_present_past",
+          "displayTitle": "18 · Hablar — To speak",
+          "displaySubtitle": "hablo / hablamos · hablé / hablamos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1aj-1-salir",
+          "lessonId": "lesson_1aj_1_salir_present_past",
+          "displayTitle": "19 · Salir — To leave or go out",
+          "displaySubtitle": "salgo / salimos · salí / salimos"
         }
       ]
     }

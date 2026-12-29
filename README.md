@@ -16,26 +16,34 @@ suggested ten-card first tryout. The Markdown is editable content for the planne
 flashcard feature, not an executable lesson pack. Flashcard mode still needs
 implementation; this draft is not listed in the active app catalog.
 
-## Current organization — catalog 24, November 24, 2026
+## Lesson names and curriculum
 
-Use **Refresh Lessons** in the app. Verb Practice now contains:
+Verb Practice contains Present & Past, Future, and Mixed Tenses. Unit Reviews,
+Situational Practice, and Archive are separate folders. Flashcards have their
+own catalog. Older release notes below use the names in effect at publication.
 
-- **Present & Past**: the ten refreshed packs first, in lesson order, followed by the remaining
-  existing present/past lessons. Refreshed titles and subtitles are labeled.
-- **Future & Time Switching**: 1AM.1, 1AN.1, and 1AO.1, in that order.
-- **Unit Reviews**: Unit Review 1, unchanged.
-- **Archive — Original Lessons**: the ten original packs from 1W.1 through 1AD.1,
-  including all three Traer packs. Their progress stays with these originals.
+Use directory `displayTitle` for a two-digit position and the verb with its
+meaning or use. Put the forms in `displaySubtitle`. Number within each folder.
+Use a distinct use for repeated verbs. Keep the canonical ID, pack title,
+version, file, and checksum stable when renaming or moving an entry. A saved
+run compares the entire lesson definition, including its embedded title.
 
-Archiving changes navigation only. Original files, canonical IDs, versions,
-directory entry IDs, and checksums are unchanged, so their local history and
-compatible paused runs remain associated with the originals. Each refreshed pack
-has a separate canonical ID ending in `_refreshed`, version 1, and independent
-progress. Do not transfer an original completion percentage to its replacement.
-Refreshed pack files live under `Lessons/Refreshed/`; original file paths remain
-stable. No app update is required. Learn by Level and Situational Practice are
-unchanged. The later sections below document earlier releases and their locations
-at the time; use this section for the current folder layout.
+Each lesson in the manifest carries a `curriculum` object. These fields support
+future browsing and have no effect on grading or the Easy, Medium and Hard steps.
+
+| Field | Meaning |
+| --- | --- |
+| verbs | Lowercase Spanish infinitives. Reviews can list several. An empty array means no single verb focus. |
+| level | Provisional CEFR estimate for the material. It does not assess the learner. |
+| focus | Grammar or communication objective |
+| unit | Provisional grouping key. The eight verbs from Dar through Llegar share core-3 with the first review. |
+| sequence | One-based position in the current folder. The directory controls navigation. |
+| theme | Everyday context or communicative purpose |
+| archived | True for originals kept for history and replay |
+
+Keep archived and current versions independent. For another way to browse the
+same lesson, reference its existing ID with a unique directory entry ID.
+Increment both catalog revisions together for navigation or metadata edits.
 
 ### Second refresh batch — Estar, Hacer, Poder, Ir and Dar
 

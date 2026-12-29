@@ -6,352 +6,903 @@
       "lessonVersion": 2,
       "mode": "drill",
       "file": "Lessons/prototype-2f.md",
-      "sha256": "0bec20512d90b4fc45aa8527a543a86afe5f7e86cd3040999efd1635e430813b"
+      "sha256": "0bec20512d90b4fc45aa8527a543a86afe5f7e86cd3040999efd1635e430813b",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A1",
+        "focus": "Present",
+        "unit": "core-1",
+        "sequence": 1,
+        "theme": "Shopping and getting help",
+        "archived": true
+      }
     },
     {
       "id": "lesson_venir_01",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/venir-01.md",
-      "sha256": "5e9b378e8e0aab56f8ebaea72337a0919077c683b30f3b44597d4bd2004d0623"
+      "sha256": "5e9b378e8e0aab56f8ebaea72337a0919077c683b30f3b44597d4bd2004d0623",
+      "curriculum": {
+        "verbs": [
+          "venir"
+        ],
+        "level": "A2",
+        "focus": "Preterite",
+        "unit": "core-1",
+        "sequence": 3,
+        "theme": "Visits and errands",
+        "archived": true
+      }
     },
     {
       "id": "lesson_poder_plans_01",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/poder-plans-01.md",
-      "sha256": "489fd863e80b5a3abd15a7f447cd09716a31f58c597d873dda75b07d3b0cfbd5"
+      "sha256": "489fd863e80b5a3abd15a7f447cd09716a31f58c597d873dda75b07d3b0cfbd5",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A1",
+        "focus": "Present",
+        "unit": "core-1",
+        "sequence": 2,
+        "theme": "Schedules and invitations",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1w_1_traer_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1w-1-traer-present-past.md",
-      "sha256": "bf0fbe32f59643942f4a0859a9097cd6c376faa39839fa230fbb1fc7e6dd3f0a"
+      "sha256": "bf0fbe32f59643942f4a0859a9097cd6c376faa39839fa230fbb1fc7e6dd3f0a",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 4,
+        "theme": "Everyday items",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1w_2_traer_connections",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1w-2-traer-connections.md",
-      "sha256": "d5e4ee5f4da427abe2d2f3461f0b4de9c1927d9d74c69148ea1d595bf2eee421"
+      "sha256": "d5e4ee5f4da427abe2d2f3461f0b4de9c1927d9d74c69148ea1d595bf2eee421",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 5,
+        "theme": "Explaining what things are for",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1w_3_traer_stories",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1w-3-traer-stories.md",
-      "sha256": "bfe3f9a8126aff7d77e4784150d62cc1204b5577dc40bfe1e370d6826dfe56f8"
+      "sha256": "bfe3f9a8126aff7d77e4784150d62cc1204b5577dc40bfe1e370d6826dfe56f8",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 6,
+        "theme": "Unexpected problems",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1x_1_poner_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1x_1_poner_present_past.md",
-      "sha256": "d380f69e44feef5110f70c88f143dd7adaed5e3c5b6e32e150e02726503f1774"
+      "sha256": "d380f69e44feef5110f70c88f143dd7adaed5e3c5b6e32e150e02726503f1774",
+      "curriculum": {
+        "verbs": [
+          "poner"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 7,
+        "theme": "Household routines",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1y_1_tener_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1y_1_tener_present_past.md",
-      "sha256": "541caa215b752b2f00e6838a1982559ff187a15a3c444ed933bec17979e0b7e8"
+      "sha256": "541caa215b752b2f00e6838a1982559ff187a15a3c444ed933bec17979e0b7e8",
+      "curriculum": {
+        "verbs": [
+          "tener"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 8,
+        "theme": "Appointments and tickets",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1z_1_estar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1z_1_estar_present_past.md",
-      "sha256": "bdc645e7189284c2ef2fefd87c04c287781464738cffb85f40633d4facc80cbc"
+      "sha256": "bdc645e7189284c2ef2fefd87c04c287781464738cffb85f40633d4facc80cbc",
+      "curriculum": {
+        "verbs": [
+          "estar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 9,
+        "theme": "Places and feelings",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1aa_1_hacer_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1aa_1_hacer_present_past.md",
-      "sha256": "f0a435f3ccd9edc6e3e205a2b367ddb3915cd8c5d38322d9a08369b909591b05"
+      "sha256": "f0a435f3ccd9edc6e3e205a2b367ddb3915cd8c5d38322d9a08369b909591b05",
+      "curriculum": {
+        "verbs": [
+          "hacer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 10,
+        "theme": "Tasks and activities",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ab_1_poder_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ab_1_poder_present_past.md",
-      "sha256": "ad8cc3b8c9ab93bd9a1c8aecc1b97a33605cddb3b0d61f5492b241e24dab69b0"
+      "sha256": "ad8cc3b8c9ab93bd9a1c8aecc1b97a33605cddb3b0d61f5492b241e24dab69b0",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 11,
+        "theme": "Abilities and obstacles",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ac_1_ir_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ac_1_ir_present_past.md",
-      "sha256": "cf07e405574b3e49e77ec85eb4d126eac522d181dd2c56eca466ee4f76dcc07b"
+      "sha256": "cf07e405574b3e49e77ec85eb4d126eac522d181dd2c56eca466ee4f76dcc07b",
+      "curriculum": {
+        "verbs": [
+          "ir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 12,
+        "theme": "Destinations and transport",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ad_1_dar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ad_1_dar_present_past.md",
-      "sha256": "6eff5f1e584ce5336caf79b4d8af497adbe6738dd37d2061ae9742011899452d"
+      "sha256": "6eff5f1e584ce5336caf79b4d8af497adbe6738dd37d2061ae9742011899452d",
+      "curriculum": {
+        "verbs": [
+          "dar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 13,
+        "theme": "Helping and giving",
+        "archived": true
+      }
     },
     {
       "id": "scenario-visiting-friends-01",
       "lessonVersion": 2,
       "mode": "scenario",
       "file": "Lessons/scenario-visiting-friends-01.json",
-      "sha256": "1b92d2cb399766719a7ccf0f190813475c4ca362e930b9edb0eba72442f6b22f"
+      "sha256": "1b92d2cb399766719a7ccf0f190813475c4ca362e930b9edb0eba72442f6b22f",
+      "curriculum": {
+        "verbs": [],
+        "level": "B1",
+        "focus": "Guided conversation",
+        "unit": "situations",
+        "sequence": 1,
+        "theme": "Three short scenes with María",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ae_1_ver_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ae_1_ver_present_past.md",
-      "sha256": "a35259174f3c73e5bc07803ab4a16340caba626ec79aa7494f8b9215457b63d9"
+      "sha256": "a35259174f3c73e5bc07803ab4a16340caba626ec79aa7494f8b9215457b63d9",
+      "curriculum": {
+        "verbs": [
+          "ver"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 14,
+        "theme": "Screens and everyday sightings",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1af_1_decir_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1af_1_decir_present_past.md",
-      "sha256": "d73def5b39b1457163d17631190f813a0b08b0a1a66b02995c3ad18f4af7d3b6"
+      "sha256": "d73def5b39b1457163d17631190f813a0b08b0a1a66b02995c3ad18f4af7d3b6",
+      "curriculum": {
+        "verbs": [
+          "decir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 15,
+        "theme": "Messages and conversations",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ag_1_querer_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ag_1_querer_present_past.md",
-      "sha256": "ab1a6d75c150ada2aa39f511e5e6547b131e46b2eb4de234f388a30c6046f9b2"
+      "sha256": "ab1a6d75c150ada2aa39f511e5e6547b131e46b2eb4de234f388a30c6046f9b2",
+      "curriculum": {
+        "verbs": [
+          "querer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 16,
+        "theme": "Wishes and intentions",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ah_1_saber_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ah_1_saber_present_past.md",
-      "sha256": "cd2ea937ab60646abb2375420dbb052248f3884a330c3d7ecab38c5111a5a30f"
+      "sha256": "cd2ea937ab60646abb2375420dbb052248f3884a330c3d7ecab38c5111a5a30f",
+      "curriculum": {
+        "verbs": [
+          "saber"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 17,
+        "theme": "Knowledge and finding out",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ai_1_hablar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ai_1_hablar_present_past.md",
-      "sha256": "4e55d7e6756c37071b0001a50fa175486eed2135000b35b5e7f2ad0af1ab971e"
+      "sha256": "4e55d7e6756c37071b0001a50fa175486eed2135000b35b5e7f2ad0af1ab971e",
+      "curriculum": {
+        "verbs": [
+          "hablar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 18,
+        "theme": "Conversations and languages",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1aj_1_salir_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1aj_1_salir_present_past.md",
-      "sha256": "273ca4a530e66e678f1fd9f208d601e0f3c9fd0b16c3be359f5b5f4be32ab104"
+      "sha256": "273ca4a530e66e678f1fd9f208d601e0f3c9fd0b16c3be359f5b5f4be32ab104",
+      "curriculum": {
+        "verbs": [
+          "salir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 19,
+        "theme": "Departures and outings",
+        "archived": true
+      }
     },
     {
       "id": "lesson_1ak_1_llegar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ak_1_llegar_present_past.md",
-      "sha256": "ff5421fd195aacab4266bc751bc8438c9c6725fa7a62b6c58db821c01fdc1b9a"
+      "sha256": "ff5421fd195aacab4266bc751bc8438c9c6725fa7a62b6c58db821c01fdc1b9a",
+      "curriculum": {
+        "verbs": [
+          "llegar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 20,
+        "theme": "Timing and travel",
+        "archived": false
+      }
     },
     {
       "id": "unit_review_01_mixed_verbs_present_past",
       "lessonVersion": 2,
       "mode": "drill",
       "file": "Lessons/unit-review-01-mixed-verbs-present-past.md",
-      "sha256": "af64902358030edeaac0f792df969e0ca5ef6bc22012151398a7489f2a799efa"
+      "sha256": "af64902358030edeaac0f792df969e0ca5ef6bc22012151398a7489f2a799efa",
+      "curriculum": {
+        "verbs": [
+          "dar",
+          "ver",
+          "decir",
+          "querer",
+          "saber",
+          "hablar",
+          "salir",
+          "llegar"
+        ],
+        "level": "B1",
+        "focus": "Present and preterite review",
+        "unit": "core-3",
+        "sequence": 1,
+        "theme": "Mixed everyday situations",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1al_1_tomar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1al_1_tomar_present_past.md",
-      "sha256": "37584ae7cf0c3e730a3f16ac832eda9196364b977a80763fc26539a05b53bbb2"
+      "sha256": "37584ae7cf0c3e730a3f16ac832eda9196364b977a80763fc26539a05b53bbb2",
+      "curriculum": {
+        "verbs": [
+          "tomar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-4",
+        "sequence": 21,
+        "theme": "Drinks and transport",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1am_1_hablar_future_plans",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1am_1_hablar_future_plans.md",
-      "sha256": "b53432d8b53fb68df6f11e4b6ec3155a0624b8b920412da23cf97670fa7dc1f4"
+      "sha256": "b53432d8b53fb68df6f11e4b6ec3155a0624b8b920412da23cf97670fa7dc1f4",
+      "curriculum": {
+        "verbs": [
+          "hablar"
+        ],
+        "level": "A2",
+        "focus": "Ir a + infinitive",
+        "unit": "future",
+        "sequence": 1,
+        "theme": "Planned conversations",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1an_1_salir_yesterday_today_tomorrow",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1an_1_salir_yesterday_today_tomorrow.md",
-      "sha256": "7e7da212c3763b2d1ab0e5e9a0f8d042ba2e7ac299d513b50d7eb3f6e8461477"
+      "sha256": "7e7da212c3763b2d1ab0e5e9a0f8d042ba2e7ac299d513b50d7eb3f6e8461477",
+      "curriculum": {
+        "verbs": [
+          "salir"
+        ],
+        "level": "B1",
+        "focus": "Preterite, present and near future",
+        "unit": "mixed",
+        "sequence": 1,
+        "theme": "Changing plans",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ao_1_tomar_simple_future",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ao_1_tomar_simple_future.md",
-      "sha256": "1d3b2542d7d367bfd925f15cec42092d5647c7ffdef43395a6ed8726c1a2d70c"
+      "sha256": "1d3b2542d7d367bfd925f15cec42092d5647c7ffdef43395a6ed8726c1a2d70c",
+      "curriculum": {
+        "verbs": [
+          "tomar"
+        ],
+        "level": "B1",
+        "focus": "Simple future",
+        "unit": "future",
+        "sequence": 2,
+        "theme": "Travel and drinks",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1w_1_traer_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1w_1_traer_present_past.md",
-      "sha256": "a0134a3deb8e924df6f9f98a1d293427a127e2c78e0ed6b649fb346c766c5b7f"
+      "sha256": "a0134a3deb8e924df6f9f98a1d293427a127e2c78e0ed6b649fb346c766c5b7f",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 4,
+        "theme": "Everyday items",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1w_2_traer_connections_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1w_2_traer_connections.md",
-      "sha256": "6ef260d9e36b8980028096366bf4e0cdd6beebea7297f8dc73ba301835e758ba"
+      "sha256": "6ef260d9e36b8980028096366bf4e0cdd6beebea7297f8dc73ba301835e758ba",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 5,
+        "theme": "Explaining what things are for",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1w_3_traer_stories_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1w_3_traer_stories.md",
-      "sha256": "e60efdb448e369687feec494ce6d1227ef77030e31db408d0e0cf7ef4d8ace16"
+      "sha256": "e60efdb448e369687feec494ce6d1227ef77030e31db408d0e0cf7ef4d8ace16",
+      "curriculum": {
+        "verbs": [
+          "traer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 6,
+        "theme": "Unexpected problems",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1x_1_poner_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1x_1_poner_present_past.md",
-      "sha256": "258aa9a67ad1489dc305f998e7b26237c3db4e1a415eeb53876602ea7d50a965"
+      "sha256": "258aa9a67ad1489dc305f998e7b26237c3db4e1a415eeb53876602ea7d50a965",
+      "curriculum": {
+        "verbs": [
+          "poner"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 7,
+        "theme": "Household routines",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1y_1_tener_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1y_1_tener_present_past.md",
-      "sha256": "b5baf42b0a784dd02e1da246e27281550cf42e04925d01a5826994fb7ff42862"
+      "sha256": "b5baf42b0a784dd02e1da246e27281550cf42e04925d01a5826994fb7ff42862",
+      "curriculum": {
+        "verbs": [
+          "tener"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 8,
+        "theme": "Appointments and tickets",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1z_1_estar_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1z_1_estar_present_past.md",
-      "sha256": "9ddb2ab5cebda863ad76a742a67b81c7b6f86dafa7bbb075254aefb27c0acb9b"
+      "sha256": "9ddb2ab5cebda863ad76a742a67b81c7b6f86dafa7bbb075254aefb27c0acb9b",
+      "curriculum": {
+        "verbs": [
+          "estar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 9,
+        "theme": "Places and feelings",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1aa_1_hacer_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1aa_1_hacer_present_past.md",
-      "sha256": "dfa19722dbb8d8c9cc37a93f255cfa4c4accfe6b9cbc63ffeef0aaf8410cc10e"
+      "sha256": "dfa19722dbb8d8c9cc37a93f255cfa4c4accfe6b9cbc63ffeef0aaf8410cc10e",
+      "curriculum": {
+        "verbs": [
+          "hacer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 10,
+        "theme": "Tasks and activities",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ab_1_poder_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ab_1_poder_present_past.md",
-      "sha256": "4be1cf0193482a8043bbbc6f84ccc81b819626addf6b843ae275359b7544798f"
+      "sha256": "4be1cf0193482a8043bbbc6f84ccc81b819626addf6b843ae275359b7544798f",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 11,
+        "theme": "Abilities and obstacles",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ac_1_ir_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ac_1_ir_present_past.md",
-      "sha256": "030562e87128460694d1e2c476f75fc85bb5ec26892ea7eaf6327f67c7d2ea5e"
+      "sha256": "030562e87128460694d1e2c476f75fc85bb5ec26892ea7eaf6327f67c7d2ea5e",
+      "curriculum": {
+        "verbs": [
+          "ir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-2",
+        "sequence": 12,
+        "theme": "Destinations and transport",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ad_1_dar_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ad_1_dar_present_past.md",
-      "sha256": "b0f25aff898c3c2d982e3740bf017d51c6988a30d45c7d9dbfdcf6e2095e0142"
+      "sha256": "b0f25aff898c3c2d982e3740bf017d51c6988a30d45c7d9dbfdcf6e2095e0142",
+      "curriculum": {
+        "verbs": [
+          "dar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 13,
+        "theme": "Helping and giving",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ap_1_llevar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ap_1_llevar_present_past.md",
-      "sha256": "54166e974392e8d2f9a20e9e89ae5776d3e072692fce248be90cb352ec9ffb7c"
+      "sha256": "54166e974392e8d2f9a20e9e89ae5776d3e072692fce248be90cb352ec9ffb7c",
+      "curriculum": {
+        "verbs": [
+          "llevar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-4",
+        "sequence": 22,
+        "theme": "Personal belongings",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1aq_1_encontrar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1aq_1_encontrar_present_past.md",
-      "sha256": "628188b96af02836f419ec7fb9b0c247f8759e58430dc54ddd85ad89c0461d7f"
+      "sha256": "628188b96af02836f419ec7fb9b0c247f8759e58430dc54ddd85ad89c0461d7f",
+      "curriculum": {
+        "verbs": [
+          "encontrar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-4",
+        "sequence": 23,
+        "theme": "Finding things and places",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ar_1_pensar_present_past",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/1ar_1_pensar_present_past.md",
-      "sha256": "97f31af71e4f36b1911abd4042687827db5c926f9039630530a99eeed02e12b2"
+      "sha256": "97f31af71e4f36b1911abd4042687827db5c926f9039630530a99eeed02e12b2",
+      "curriculum": {
+        "verbs": [
+          "pensar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-4",
+        "sequence": 24,
+        "theme": "Thoughts and intentions",
+        "archived": false
+      }
     },
     {
       "id": "scenario-restaurant-01",
       "lessonVersion": 1,
       "mode": "scenario",
       "file": "Lessons/scenario-restaurant-01.json",
-      "sha256": "6e95097b6a5cf9c37005d7934298b400f914e139993a7f903e5b51cdf39e7e28"
+      "sha256": "6e95097b6a5cf9c37005d7934298b400f914e139993a7f903e5b51cdf39e7e28",
+      "curriculum": {
+        "verbs": [],
+        "level": "B1",
+        "focus": "Guided conversation",
+        "unit": "situations",
+        "sequence": 2,
+        "theme": "Order lunch, fix a mix-up and pay by card",
+        "archived": false
+      }
     },
     {
       "id": "scenario-train-station-01",
       "lessonVersion": 1,
       "mode": "scenario",
       "file": "Lessons/scenario-train-station-01.json",
-      "sha256": "f56fd5834aed0ccaf63590b193b5c80792913b2f043751cec71796d0dc3bb3a5"
+      "sha256": "f56fd5834aed0ccaf63590b193b5c80792913b2f043751cec71796d0dc3bb3a5",
+      "curriculum": {
+        "verbs": [],
+        "level": "B1",
+        "focus": "Guided conversation",
+        "unit": "situations",
+        "sequence": 3,
+        "theme": "Buy tickets, miss a train and find the right platform",
+        "archived": false
+      }
     },
     {
       "id": "lesson_venir_01_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/venir-01.md",
-      "sha256": "5bcd3a935be4275c803b5a1c6d885c2fcdc54fb30c846fa631be314f32416b26"
+      "sha256": "5bcd3a935be4275c803b5a1c6d885c2fcdc54fb30c846fa631be314f32416b26",
+      "curriculum": {
+        "verbs": [
+          "venir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 3,
+        "theme": "Visits and errands",
+        "archived": false
+      }
     },
     {
       "id": "lesson_poder_everyday_01_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/poder-everyday-01.md",
-      "sha256": "08f4d22776d696547dfdc02e1289d892c6feec501128bf86f0d3d7cbb80fece7"
+      "sha256": "08f4d22776d696547dfdc02e1289d892c6feec501128bf86f0d3d7cbb80fece7",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 1,
+        "theme": "Shopping and getting help",
+        "archived": false
+      }
     },
     {
       "id": "lesson_poder_plans_01_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/poder-plans-01.md",
-      "sha256": "8e06268fd1db7d2cd0aa5b2809560ee528d89d3d35a81a74464f71f7ef4b2265"
+      "sha256": "8e06268fd1db7d2cd0aa5b2809560ee528d89d3d35a81a74464f71f7ef4b2265",
+      "curriculum": {
+        "verbs": [
+          "poder"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-1",
+        "sequence": 2,
+        "theme": "Schedules and invitations",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ae_1_ver_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ae_1_ver_present_past.md",
-      "sha256": "911b9f0611a337f5609b98045a1863397ab9af6615e6113d2d73632c2e7c0f1e"
+      "sha256": "911b9f0611a337f5609b98045a1863397ab9af6615e6113d2d73632c2e7c0f1e",
+      "curriculum": {
+        "verbs": [
+          "ver"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 14,
+        "theme": "Screens and everyday sightings",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1af_1_decir_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1af_1_decir_present_past.md",
-      "sha256": "f756fcdeed430f638e65c22ffcc7bd1e95268b373392f4f23d716d5bcf840f5b"
+      "sha256": "f756fcdeed430f638e65c22ffcc7bd1e95268b373392f4f23d716d5bcf840f5b",
+      "curriculum": {
+        "verbs": [
+          "decir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 15,
+        "theme": "Messages and conversations",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ag_1_querer_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ag_1_querer_present_past.md",
-      "sha256": "1f6f5907d361b5fc4ac05ecd9bff28251fc37a031fec7fbf4a9970162b9cef08"
+      "sha256": "1f6f5907d361b5fc4ac05ecd9bff28251fc37a031fec7fbf4a9970162b9cef08",
+      "curriculum": {
+        "verbs": [
+          "querer"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 16,
+        "theme": "Wishes and intentions",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ah_1_saber_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ah_1_saber_present_past.md",
-      "sha256": "dd23245d5e9b3a6d109e91efef1f416e739c05e21d33e1a7049ad20c4c46fb59"
+      "sha256": "dd23245d5e9b3a6d109e91efef1f416e739c05e21d33e1a7049ad20c4c46fb59",
+      "curriculum": {
+        "verbs": [
+          "saber"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 17,
+        "theme": "Knowledge and finding out",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1ai_1_hablar_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1ai_1_hablar_present_past.md",
-      "sha256": "1dda3162a041143e552c12bd2c98fabca29765865badcee24b14a06098d439fc"
+      "sha256": "1dda3162a041143e552c12bd2c98fabca29765865badcee24b14a06098d439fc",
+      "curriculum": {
+        "verbs": [
+          "hablar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 18,
+        "theme": "Conversations and languages",
+        "archived": false
+      }
     },
     {
       "id": "lesson_1aj_1_salir_present_past_refreshed",
       "lessonVersion": 1,
       "mode": "drill",
       "file": "Lessons/Refreshed/1aj_1_salir_present_past.md",
-      "sha256": "701df60ffdd966558c531506c57207a656f1e3aa3ec7ecf00dfe23c060870f15"
+      "sha256": "701df60ffdd966558c531506c57207a656f1e3aa3ec7ecf00dfe23c060870f15",
+      "curriculum": {
+        "verbs": [
+          "salir"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 19,
+        "theme": "Departures and outings",
+        "archived": false
+      }
     }
   ],
-  "catalogRevision": 30,
+  "catalogRevision": 31,
   "directoryFile": "lesson_directory.json"
 }
