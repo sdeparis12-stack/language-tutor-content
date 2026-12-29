@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 29,
+  "catalogRevision": 30,
   "roots": [
     {
       "type": "folder",
@@ -154,18 +154,21 @@
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1ah-1-saber",
-              "lessonId": "lesson_1ah_1_saber_present_past"
+              "entryId": "verbs-1ah-1-saber-refreshed",
+              "lessonId": "lesson_1ah_1_saber_present_past_refreshed",
+              "displaySubtitle": "44 exercises · sé / sabemos, then supe / supimos"
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1ai-1-hablar",
-              "lessonId": "lesson_1ai_1_hablar_present_past"
+              "entryId": "verbs-1ai-1-hablar-refreshed",
+              "lessonId": "lesson_1ai_1_hablar_present_past_refreshed",
+              "displaySubtitle": "44 exercises · hablo / hablamos, then hablé / hablamos"
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1aj-1-salir",
-              "lessonId": "lesson_1aj_1_salir_present_past"
+              "entryId": "verbs-1aj-1-salir-refreshed",
+              "lessonId": "lesson_1aj_1_salir_present_past_refreshed",
+              "displaySubtitle": "44 exercises · salgo / salimos, then salí / salimos"
             },
             {
               "type": "lesson",
@@ -323,6 +326,21 @@
               "type": "lesson",
               "entryId": "verbs-1ag-1-querer",
               "lessonId": "lesson_1ag_1_querer_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ah-1-saber",
+              "lessonId": "lesson_1ah_1_saber_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1ai-1-hablar",
+              "lessonId": "lesson_1ai_1_hablar_present_past"
+            },
+            {
+              "type": "lesson",
+              "entryId": "verbs-1aj-1-salir",
+              "lessonId": "lesson_1aj_1_salir_present_past"
             }
           ]
         }
@@ -391,7 +409,7 @@
               "cue": "¿Podemos…? · changing tickets"
             },
             {
-              "lessonId": "lesson_1aj_1_salir_present_past",
+              "lessonId": "lesson_1aj_1_salir_present_past_refreshed",
               "cue": "Salgo / salimos · for a train, use sale"
             }
           ]

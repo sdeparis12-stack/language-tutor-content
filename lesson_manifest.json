@@ -329,8 +329,29 @@
       "mode": "drill",
       "file": "Lessons/Refreshed/1ag_1_querer_present_past.md",
       "sha256": "1f6f5907d361b5fc4ac05ecd9bff28251fc37a031fec7fbf4a9970162b9cef08"
+    },
+    {
+      "id": "lesson_1ah_1_saber_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1ah_1_saber_present_past.md",
+      "sha256": "dd23245d5e9b3a6d109e91efef1f416e739c05e21d33e1a7049ad20c4c46fb59"
+    },
+    {
+      "id": "lesson_1ai_1_hablar_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1ai_1_hablar_present_past.md",
+      "sha256": "1dda3162a041143e552c12bd2c98fabca29765865badcee24b14a06098d439fc"
+    },
+    {
+      "id": "lesson_1aj_1_salir_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1aj_1_salir_present_past.md",
+      "sha256": "701df60ffdd966558c531506c57207a656f1e3aa3ec7ecf00dfe23c060870f15"
     }
   ],
-  "catalogRevision": 29,
+  "catalogRevision": 30,
   "directoryFile": "lesson_directory.json"
 }
