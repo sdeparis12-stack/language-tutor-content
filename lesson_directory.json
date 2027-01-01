@@ -1,6 +1,6 @@
 {
   "directoryVersion": 1,
-  "catalogRevision": 32,
+  "catalogRevision": 33,
   "roots": [
     {
       "type": "folder",
@@ -147,15 +147,15 @@
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1ak-1-llegar",
-              "lessonId": "lesson_1ak_1_llegar_present_past",
+              "entryId": "verbs-1ak-1-llegar-refreshed",
+              "lessonId": "lesson_1ak_1_llegar_present_past_refreshed",
               "displayTitle": "20 · Llegar — To arrive",
               "displaySubtitle": "llego / llegamos · llegué / llegamos"
             },
             {
               "type": "lesson",
-              "entryId": "verbs-1al-1-tomar",
-              "lessonId": "lesson_1al_1_tomar_present_past",
+              "entryId": "verbs-1al-1-tomar-refreshed",
+              "lessonId": "lesson_1al_1_tomar_present_past_refreshed",
               "displaySubtitle": "tomo / tomamos · tomé / tomamos",
               "displayTitle": "21 · Tomar — To take or drink"
             },
@@ -448,6 +448,20 @@
           "lessonId": "lesson_1aj_1_salir_present_past",
           "displayTitle": "19 · Salir — To leave or go out",
           "displaySubtitle": "salgo / salimos · salí / salimos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1ak-1-llegar",
+          "lessonId": "lesson_1ak_1_llegar_present_past",
+          "displayTitle": "20 · Llegar — To arrive",
+          "displaySubtitle": "llego / llegamos · llegué / llegamos"
+        },
+        {
+          "type": "lesson",
+          "entryId": "verbs-1al-1-tomar",
+          "lessonId": "lesson_1al_1_tomar_present_past",
+          "displaySubtitle": "tomo / tomamos · tomé / tomamos",
+          "displayTitle": "21 · Tomar — To take or drink"
         }
       ]
     }

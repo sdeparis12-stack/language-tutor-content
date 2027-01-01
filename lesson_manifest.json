@@ -374,7 +374,7 @@
         "unit": "core-3",
         "sequence": 20,
         "theme": "Timing and travel",
-        "archived": false
+        "archived": true
       }
     },
     {
@@ -417,7 +417,7 @@
         "unit": "core-4",
         "sequence": 21,
         "theme": "Drinks and transport",
-        "archived": false
+        "archived": true
       }
     },
     {
@@ -922,8 +922,44 @@
         "theme": "Everyday choices and getting around",
         "archived": false
       }
+    },
+    {
+      "id": "lesson_1ak_1_llegar_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1ak_1_llegar_present_past.md",
+      "sha256": "62c3bfe169483825b935bbec12eeb92064840526cdbeb1313a1a922f467a7167",
+      "curriculum": {
+        "verbs": [
+          "llegar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-3",
+        "sequence": 20,
+        "theme": "Arrivals, directions and delays",
+        "archived": false
+      }
+    },
+    {
+      "id": "lesson_1al_1_tomar_present_past_refreshed",
+      "lessonVersion": 1,
+      "mode": "drill",
+      "file": "Lessons/Refreshed/1al_1_tomar_present_past.md",
+      "sha256": "4b24cf73078c9fa5c2743fc3ac9009748a0627c5a4c2003de6b1dae7fd0e5c0f",
+      "curriculum": {
+        "verbs": [
+          "tomar"
+        ],
+        "level": "A2",
+        "focus": "Present and preterite",
+        "unit": "core-4",
+        "sequence": 21,
+        "theme": "Drinks, transport and decisions",
+        "archived": false
+      }
     }
   ],
-  "catalogRevision": 32,
+  "catalogRevision": 33,
   "directoryFile": "lesson_directory.json"
 }
